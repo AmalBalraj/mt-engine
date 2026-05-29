@@ -1,0 +1,517 @@
+{
+  "leaderboard": [
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "58cd280c99b13709",
+      "weights": {
+        "w1_sentiment": 0.2,
+        "w2_velocity": 0.15,
+        "w3_price_momentum": 0.2,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "a2c126c89ca3e0cf",
+      "weights": {
+        "w1_sentiment": 0.2,
+        "w2_velocity": 0.15,
+        "w3_price_momentum": 0.3,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "d5dbdd635c3680cf",
+      "weights": {
+        "w1_sentiment": 0.2,
+        "w2_velocity": 0.15,
+        "w3_price_momentum": 0.4,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "62b176e8006d6b13",
+      "weights": {
+        "w1_sentiment": 0.2,
+        "w2_velocity": 0.25,
+        "w3_price_momentum": 0.2,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "356e36751fdcc5ea",
+      "weights": {
+        "w1_sentiment": 0.2,
+        "w2_velocity": 0.25,
+        "w3_price_momentum": 0.3,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "fe3a85b5ee1fe828",
+      "weights": {
+        "w1_sentiment": 0.2,
+        "w2_velocity": 0.25,
+        "w3_price_momentum": 0.4,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "62c6a52f3a64a828",
+      "weights": {
+        "w1_sentiment": 0.2,
+        "w2_velocity": 0.35,
+        "w3_price_momentum": 0.2,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "c964b2c90976e4dd",
+      "weights": {
+        "w1_sentiment": 0.2,
+        "w2_velocity": 0.35,
+        "w3_price_momentum": 0.3,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "703c2879c399537c",
+      "weights": {
+        "w1_sentiment": 0.2,
+        "w2_velocity": 0.35,
+        "w3_price_momentum": 0.4,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "08eabc36b4acab6f",
+      "weights": {
+        "w1_sentiment": 0.3,
+        "w2_velocity": 0.15,
+        "w3_price_momentum": 0.2,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "475202441d82a0a1",
+      "weights": {
+        "w1_sentiment": 0.3,
+        "w2_velocity": 0.15,
+        "w3_price_momentum": 0.3,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "7fdb1e4546be7e95",
+      "weights": {
+        "w1_sentiment": 0.3,
+        "w2_velocity": 0.15,
+        "w3_price_momentum": 0.4,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "27bfcf56ce5da9f7",
+      "weights": {
+        "w1_sentiment": 0.3,
+        "w2_velocity": 0.25,
+        "w3_price_momentum": 0.2,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "69e8455afc4e5abb",
+      "weights": {
+        "w1_sentiment": 0.3,
+        "w2_velocity": 0.25,
+        "w3_price_momentum": 0.3,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "d03cbc947456bb75",
+      "weights": {
+        "w1_sentiment": 0.3,
+        "w2_velocity": 0.25,
+        "w3_price_momentum": 0.4,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "9e56110f04261194",
+      "weights": {
+        "w1_sentiment": 0.3,
+        "w2_velocity": 0.35,
+        "w3_price_momentum": 0.2,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "c94b4f1c75e00d6d",
+      "weights": {
+        "w1_sentiment": 0.3,
+        "w2_velocity": 0.35,
+        "w3_price_momentum": 0.3,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "8cbd771d491182fc",
+      "weights": {
+        "w1_sentiment": 0.3,
+        "w2_velocity": 0.35,
+        "w3_price_momentum": 0.4,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "7b79d5c987991f37",
+      "weights": {
+        "w1_sentiment": 0.4,
+        "w2_velocity": 0.15,
+        "w3_price_momentum": 0.2,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "4f5f08b172bfd488",
+      "weights": {
+        "w1_sentiment": 0.4,
+        "w2_velocity": 0.15,
+        "w3_price_momentum": 0.3,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "58e484e47a5d9afa",
+      "weights": {
+        "w1_sentiment": 0.4,
+        "w2_velocity": 0.15,
+        "w3_price_momentum": 0.4,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "9898891e4d4d62ef",
+      "weights": {
+        "w1_sentiment": 0.4,
+        "w2_velocity": 0.25,
+        "w3_price_momentum": 0.2,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "be2faec005ead13c",
+      "weights": {
+        "w1_sentiment": 0.4,
+        "w2_velocity": 0.25,
+        "w3_price_momentum": 0.3,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "a133559912dfcbf8",
+      "weights": {
+        "w1_sentiment": 0.4,
+        "w2_velocity": 0.25,
+        "w3_price_momentum": 0.4,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "1d1ad4b0999d3c94",
+      "weights": {
+        "w1_sentiment": 0.4,
+        "w2_velocity": 0.35,
+        "w3_price_momentum": 0.2,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "6844ca15123759f0",
+      "weights": {
+        "w1_sentiment": 0.4,
+        "w2_velocity": 0.35,
+        "w3_price_momentum": 0.3,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    },
+    {
+      "decisions_by_action": {
+        "BUY": 0,
+        "HOLD": 13,
+        "SELL": 0,
+        "STRONG_BUY": 0,
+        "STRONG_SELL": 0
+      },
+      "hit_rate": null,
+      "hypothetical_cumulative_return": 0.0,
+      "run_id": "606356fd50a6eb82",
+      "weights": {
+        "w1_sentiment": 0.4,
+        "w2_velocity": 0.35,
+        "w3_price_momentum": 0.4,
+        "w4_confluence": 0.05,
+        "w5_manipulation": 0.05
+      }
+    }
+  ]
+}

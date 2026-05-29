@@ -1,0 +1,40 @@
+[project]
+name = "mt-engine"
+version = "0.1.0"
+description = "Crypto sentiment-driven decision engine — consumes mt-scraper streams, emits buy/sell/hold decisions"
+requires-python = ">=3.10"
+dependencies = [
+    "redis[hiredis]>=5.0.0",
+    "aiohttp>=3.9.0",
+    "pydantic-settings>=2.0.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0.0",
+    "vaderSentiment>=3.3.2",
+    "transformers>=4.40.0",
+    "torch>=2.0.0",
+    "anthropic>=0.40.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "fakeredis[lua]>=2.21",
+    "ruff>=0.3",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "config*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

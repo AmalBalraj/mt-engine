@@ -1,0 +1,203 @@
+tokens:
+  BTC:
+    name: Bitcoin
+    aliases: ["bitcoin", "btc", "xbt", "sats"]
+    ambiguous: false
+    coingecko_id: bitcoin
+
+  ETH:
+    name: Ethereum
+    aliases: ["ethereum", "eth", "ether"]
+    ambiguous: false
+    coingecko_id: ethereum
+
+  SOL:
+    name: Solana
+    aliases: ["solana", "sol"]
+    ambiguous: true
+    context_keywords: ["solana", "phantom", "raydium", "jupiter", "spl"]
+    coingecko_id: solana
+    mint_address: "So11111111111111111111111111111111111111112"
+
+  BNB:
+    name: BNB
+    aliases: ["bnb", "binance coin", "binance"]
+    ambiguous: false
+    coingecko_id: binancecoin
+
+  XRP:
+    name: XRP
+    aliases: ["xrp", "ripple"]
+    ambiguous: false
+    coingecko_id: ripple
+
+  ADA:
+    name: Cardano
+    aliases: ["cardano", "ada"]
+    ambiguous: false
+    coingecko_id: cardano
+
+  AVAX:
+    name: Avalanche
+    aliases: ["avalanche", "avax"]
+    ambiguous: false
+    coingecko_id: avalanche-2
+
+  DOGE:
+    name: Dogecoin
+    aliases: ["dogecoin", "doge"]
+    ambiguous: false
+    coingecko_id: dogecoin
+
+  DOT:
+    name: Polkadot
+    aliases: ["polkadot", "dot"]
+    ambiguous: true
+    context_keywords: ["polkadot", "parachain", "kusama", "substrate", "polka"]
+    coingecko_id: polkadot
+
+  MATIC:
+    name: Polygon
+    aliases: ["polygon", "matic"]
+    ambiguous: false
+    coingecko_id: matic-network
+
+  LINK:
+    name: Chainlink
+    aliases: ["chainlink", "link"]
+    ambiguous: true
+    context_keywords: ["chainlink", "oracle", "data feed", "ccip", "smart contract"]
+    coingecko_id: chainlink
+
+  UNI:
+    name: Uniswap
+    aliases: ["uniswap", "uni"]
+    ambiguous: false
+    coingecko_id: uniswap
+
+  LTC:
+    name: Litecoin
+    aliases: ["litecoin", "ltc"]
+    ambiguous: false
+    coingecko_id: litecoin
+
+  ATOM:
+    name: Cosmos
+    aliases: ["cosmos", "atom"]
+    ambiguous: true
+    context_keywords: ["cosmos", "ibc", "tendermint", "hub", "blockchain"]
+    coingecko_id: cosmos
+
+  NEAR:
+    name: NEAR Protocol
+    aliases: ["near protocol"]
+    ambiguous: true
+    context_keywords: ["protocol", "aurora", "sharding", "blockchain"]
+    coingecko_id: near
+
+  ONE:
+    name: Harmony
+    aliases: ["harmony one", "harmony"]
+    ambiguous: true
+    context_keywords: ["harmony one", "harmony bridge", "harmony shard", "harmony defi"]
+    coingecko_id: harmony
+
+  FTM:
+    name: Fantom
+    aliases: ["fantom", "ftm"]
+    ambiguous: false
+    coingecko_id: fantom
+
+  ALGO:
+    name: Algorand
+    aliases: ["algorand", "algo"]
+    ambiguous: false
+    coingecko_id: algorand
+
+  SAND:
+    name: The Sandbox
+    aliases: ["sandbox", "sand"]
+    ambiguous: true
+    context_keywords: ["sandbox token", "sandbox metaverse", "virtual land", "sand token"]
+    coingecko_id: the-sandbox
+
+  MANA:
+    name: Decentraland
+    aliases: ["decentraland", "mana"]
+    ambiguous: true
+    context_keywords: ["decentraland", "mana token", "virtual land", "metaverse"]
+    coingecko_id: decentraland
+
+  JUP:
+    name: Jupiter
+    aliases: ["jupiter", "jup"]
+    ambiguous: true
+    context_keywords: ["jupiter exchange", "jupiter aggregator", "jup token", "dex", "swap", "solana"]
+    coingecko_id: jupiter-exchange-solana
+    mint_address: "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+
+  JTO:
+    name: Jito
+    aliases: ["jito", "jto"]
+    ambiguous: false
+    coingecko_id: jito-governance-token
+    mint_address: "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+
+  PYTH:
+    name: Pyth Network
+    aliases: ["pyth network", "pyth"]
+    ambiguous: false
+    coingecko_id: pyth-network
+    mint_address: "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3"
+
+  DRIFT:
+    name: Drift Protocol
+    aliases: ["drift protocol", "drift"]
+    ambiguous: true
+    context_keywords: ["drift protocol", "drift perp", "drift dex", "perpetual", "solana perp"]
+    coingecko_id: drift-protocol
+    mint_address: "DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7"
+
+  TNSR:
+    name: Tensor
+    aliases: ["tensor", "tnsr"]
+    ambiguous: false
+    coingecko_id: tensor
+    mint_address: "TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6"
+
+  BONK:
+    name: Bonk
+    aliases: ["bonk"]
+    ambiguous: false
+    coingecko_id: bonk
+    mint_address: "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+
+  WIF:
+    name: dogwifhat
+    aliases: ["dogwifhat", "wif"]
+    ambiguous: false
+    coingecko_id: dogwifhat
+    mint_address: "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+
+  POPCAT:
+    name: Popcat
+    aliases: ["popcat"]
+    ambiguous: false
+    coingecko_id: popcat
+    mint_address: "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr"
+
+  MEW:
+    name: cat in a dogs world
+    aliases: ["mew", "cat in a dogs world"]
+    ambiguous: true
+    context_keywords: ["cat in a dogs world", "mew token", "mew solana", "solana memecoin"]
+    coingecko_id: cat-in-a-dogs-world
+    mint_address: "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5"
+
+  BOME:
+    name: Book of Meme
+    aliases: ["book of meme", "bome"]
+    ambiguous: true
+    context_keywords: ["book of meme", "bome solana", "bome token", "solana memecoin"]
+    coingecko_id: book-of-meme
+    mint_address: "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82"

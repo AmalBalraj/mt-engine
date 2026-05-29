@@ -1,0 +1,11 @@
+# Fast-cadence manipulation config for live end-to-end demos only.
+# Same thresholds as config/manipulation.yaml but scans every few seconds so a
+# short verification run actually sees a flag fire. Do not use in production.
+new_account_credibility_max:   0.3
+new_account_share_min:         0.5
+new_account_count_min:         10
+text_similarity_share_min:     0.3
+text_similarity_min_count:     5
+source_monoculture_count_min:  20
+manipulation_ttl_seconds:      1800
+interval_seconds:              3

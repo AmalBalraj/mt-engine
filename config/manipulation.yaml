@@ -1,0 +1,21 @@
+# Manipulation-detector thresholds (Phase 5).
+# Loaded via src/manipulation/config.py (Pydantic). The detector runs as a
+# background task per ticker on `interval_seconds` and sets a TTL'd
+# `engine:manipulation:{ticker}` flag the risk gate reads — see
+# ARCHITECTURE.md "Risk / sanity gate" + STEPS_TAKEN Phase 5.
+
+# --- Burst from new (low-credibility) accounts ---
+new_account_credibility_max:   0.3    # credibility below this ≈ new/unknown account
+new_account_share_min:         0.5    # >this fraction of 5m mentions from low-cred authors → flag
+new_account_count_min:         10     # ...but only once 5m mention count exceeds this
+
+# --- Copy-paste / text-similarity cluster ---
+text_similarity_share_min:     0.3    # >this fraction of 5m mentions sharing one normalized text → flag
+text_similarity_min_count:     5      # ...but only once 5m mention count reaches this (avoid tiny-sample noise)
+
+# --- Source monoculture ---
+source_monoculture_count_min:  20     # all 5m mentions from a single source AND count >this → flag
+
+# --- Flag lifetime + scan cadence ---
+manipulation_ttl_seconds:      1800   # 30 min; flag expires unless re-set
+interval_seconds:              60     # detector scans each ticker this often

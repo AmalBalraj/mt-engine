@@ -1,0 +1,9 @@
+# Risk / sanity gate thresholds (Phase 4).
+# Loaded via src/scoring/risk_config.py (Pydantic). Every value here is a
+# safety floor on the noisy decisions the composite scorer emits — see
+# ARCHITECTURE.md "Risk / sanity gate".
+
+min_liquidity_usd:                50000      # below this → force HOLD (wash-trade / pump targets)
+cooldown_minutes:                 15         # suppress same-direction non-HOLD within this window
+max_daily_decisions_per_ticker:   20         # per ticker, per UTC day
+max_price_gap_pct:                10.0       # latest vs prior snapshot >this% in <60s → bad data → HOLD

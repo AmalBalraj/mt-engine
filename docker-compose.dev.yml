@@ -1,0 +1,19 @@
+services:
+  engine:
+    build: .
+    container_name: mt-engine
+    env_file: .env
+    environment:
+      REDIS_HOST: mt-scraper-redis-1
+      REDIS_PORT: 6379
+      HEALTH_PORT: 8082
+    ports:
+      - "8082:8082"
+    networks:
+      - mt-scraper-net
+    restart: unless-stopped
+
+networks:
+  mt-scraper-net:
+    external: true
+    name: mt-scraper_default
