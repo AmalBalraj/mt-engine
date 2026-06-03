@@ -11,7 +11,7 @@ from src.models.decision import (
     DecisionContext,
 )
 from src.publisher.publisher import DecisionPublisher
-from src.scoring.decision_mapper import map_score_to_action
+from src.scoring.decision_mapper import DecisionThresholds, map_score_to_action
 from src.scoring.risk_gate import RiskSanityGate
 from src.scoring.scorer import CompositeScorer, ScoreResult
 from src.state.store import KNOWN_SOURCES, TickerStateStore
@@ -32,6 +32,7 @@ class ScoringLoop:
         heartbeat: HeartbeatEmitter,
         tickers: list[str],
         interval_seconds: int = 10,
+        thresholds: DecisionThresholds | None = None,
     ):
         self.store = store
         self.scorer = scorer
@@ -40,6 +41,7 @@ class ScoringLoop:
         self.heartbeat = heartbeat
         self.tickers = tickers
         self.interval = interval_seconds
+        self.thresholds = thresholds
 
     async def start(self) -> None:
         while True:
@@ -78,11 +80,11 @@ class ScoringLoop:
                     },
                 )
 
-                action = map_score_to_action(result.score)
+                action = map_score_to_action(result.score, self.thresholds)
                 now = datetime.now(timezone.utc)
                 now_ms = int(now.timestamp() * 1000)
                 gate_result = await self.gate.evaluate(
-                    ticker, action, state, now_ms=now_ms
+                    ticker, action, state, now_ms=now_ms, components=result.components
                 )
                 if not gate_result.publish:
                     logger.debug(f"gate suppressed {ticker} {action.value}")

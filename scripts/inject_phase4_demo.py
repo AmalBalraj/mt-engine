@@ -25,6 +25,9 @@ import sys
 import time
 
 import redis
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # ticker -> (liquidity_usd, [(age_seconds, price), ...] most-recent last)
 TICKERS = {
@@ -39,6 +42,7 @@ def main():
     r = redis.Redis(
         host=os.getenv("REDIS_HOST", "localhost"),
         port=int(os.getenv("REDIS_PORT", "6379")),
+        password=os.getenv("REDIS_PASSWORD") or None,
         decode_responses=False,
     )
     r.ping()

@@ -1,0 +1,4838 @@
+{
+  "decisions": [
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 82.38,
+        "liquidity_usd": 29062776.66,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 112803443.51
+      },
+      "id": "backtest:SOL:1779920015428:0",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "SOL",
+      "timestamp": "2026-05-27T22:13:35.428926+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.1913,
+        "liquidity_usd": 277069.05,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 17806.43
+      },
+      "id": "backtest:JUP:1779920015428:1",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JUP",
+      "timestamp": "2026-05-27T22:13:35.428926+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5509,
+        "liquidity_usd": 1190974.79,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 580434.66
+      },
+      "id": "backtest:JTO:1779920015428:2",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-27T22:13:35.428926+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.04009,
+        "liquidity_usd": 9451.51,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 1994.25
+      },
+      "id": "backtest:PYTH:1779920015428:3",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "PYTH",
+      "timestamp": "2026-05-27T22:13:35.428926+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.03216,
+        "liquidity_usd": 24269.8,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 2.13
+      },
+      "id": "backtest:DRIFT:1779920015428:4",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "DRIFT",
+      "timestamp": "2026-05-27T22:13:35.428926+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.03696,
+        "liquidity_usd": 64984.0,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 5658.89
+      },
+      "id": "backtest:TNSR:1779920015788:5",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "TNSR",
+      "timestamp": "2026-05-27T22:13:35.788995+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 5.731e-06,
+        "liquidity_usd": 813343.68,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 1693.27
+      },
+      "id": "backtest:BONK:1779920015788:6",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-27T22:13:35.788995+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.1872,
+        "liquidity_usd": 4808283.48,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 233025.38
+      },
+      "id": "backtest:WIF:1779920015788:7",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "WIF",
+      "timestamp": "2026-05-27T22:13:35.788995+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.05268,
+        "liquidity_usd": 3303446.03,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 148459.22
+      },
+      "id": "backtest:POPCAT:1779920015788:8",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "POPCAT",
+      "timestamp": "2026-05-27T22:13:35.788995+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.0005175,
+        "liquidity_usd": 8690490.16,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 207541.11
+      },
+      "id": "backtest:MEW:1779920015788:9",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "MEW",
+      "timestamp": "2026-05-27T22:13:35.788995+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.0005016,
+        "liquidity_usd": 10222149.87,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 437889.63
+      },
+      "id": "backtest:BOME:1779920016291:10",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BOME",
+      "timestamp": "2026-05-27T22:13:36.291490+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.18352960045504305,
+        "sentiment_signal": 0.9176480022752151,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.18352960045504305,
+      "confidence": 0.18352960045504305,
+      "context": {
+        "avg_sentiment_15m": 0.786963,
+        "latest_price_usd": 0.92,
+        "liquidity_usd": 2400000.0,
+        "mention_count_1h": 1,
+        "mention_count_5m": 1,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.786963,
+        "sentiment_avg_5m": 0.786963,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 1,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 1
+        },
+        "volume_24h": 8500000.0
+      },
+      "id": "backtest:JUP:1780010582514:11",
+      "reasons": [
+        "positive_sentiment_momentum"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JUP",
+      "timestamp": "2026-05-28T23:23:02.514443+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.1848796329868596,
+        "sentiment_signal": 0.924398164934298,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.1848796329868596,
+      "confidence": 0.1848796329868596,
+      "context": {
+        "avg_sentiment_15m": 0.809222,
+        "latest_price_usd": 0.92,
+        "liquidity_usd": 2400000.0,
+        "mention_count_1h": 2,
+        "mention_count_5m": 2,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.809222,
+        "sentiment_avg_5m": 0.809222,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 2,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 2
+        },
+        "volume_24h": 8500000.0
+      },
+      "id": "backtest:JUP:1780010583628:12",
+      "reasons": [
+        "positive_sentiment_momentum"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "JUP",
+      "timestamp": "2026-05-28T23:23:03.628231+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.24123878537569843,
+        "sentiment_signal": 0.7068468922160448,
+        "velocity_signal": 0.9986940693248946
+      },
+      "composite_score": 0.24123878537569843,
+      "confidence": 0.24123878537569843,
+      "context": {
+        "avg_sentiment_15m": 0.440427,
+        "latest_price_usd": 2.8e-05,
+        "liquidity_usd": 1000000.0,
+        "mention_count_1h": 12,
+        "mention_count_5m": 12,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.440427,
+        "sentiment_avg_5m": 0.440427,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 12,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 12,
+          "twitter": 0
+        },
+        "volume_24h": 5000000.0
+      },
+      "id": "backtest:BONK:1780010583642:13",
+      "reasons": [
+        "positive_sentiment_momentum",
+        "velocity_spike"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-28T23:23:03.642035+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.24127256236123873,
+        "sentiment_signal": 0.7068468922160448,
+        "velocity_signal": 0.9990318391802975
+      },
+      "composite_score": 0.24127256236123873,
+      "confidence": 0.24127256236123873,
+      "context": {
+        "avg_sentiment_15m": 0.440427,
+        "latest_price_usd": 2.8e-05,
+        "liquidity_usd": 1000000.0,
+        "mention_count_1h": 13,
+        "mention_count_5m": 13,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.440427,
+        "sentiment_avg_5m": 0.440427,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 13,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 13,
+          "twitter": 0
+        },
+        "volume_24h": 5000000.0
+      },
+      "id": "backtest:BONK:1780010583642:14",
+      "reasons": [
+        "positive_sentiment_momentum",
+        "velocity_spike"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-28T23:23:03.642714+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.17782781498768888,
+        "sentiment_signal": 0.8891390749384444,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.17782781498768888,
+      "confidence": 0.17782781498768888,
+      "context": {
+        "avg_sentiment_15m": 0.7089,
+        "latest_price_usd": 0.92,
+        "liquidity_usd": 2400000.0,
+        "mention_count_1h": 1,
+        "mention_count_5m": 1,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.7089,
+        "sentiment_avg_5m": 0.7089,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 1,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 1
+        },
+        "volume_24h": 8500000.0
+      },
+      "id": "backtest:JUP:1780049117657:15",
+      "reasons": [
+        "positive_sentiment_momentum"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JUP",
+      "timestamp": "2026-05-29T10:05:17.657975+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.1692261492739155,
+        "sentiment_signal": 0.8461307463695774,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.1692261492739155,
+      "confidence": 0.1692261492739155,
+      "context": {
+        "avg_sentiment_15m": 0.621186,
+        "latest_price_usd": 0.92,
+        "liquidity_usd": 2400000.0,
+        "mention_count_1h": 2,
+        "mention_count_5m": 2,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.621186,
+        "sentiment_avg_5m": 0.621186,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 2,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 2
+        },
+        "volume_24h": 8500000.0
+      },
+      "id": "backtest:JUP:1780049117661:16",
+      "reasons": [
+        "positive_sentiment_momentum"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "JUP",
+      "timestamp": "2026-05-29T10:05:17.661891+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.18529185939093448,
+        "sentiment_signal": 0.9264592969546723,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.18529185939093448,
+      "confidence": 0.18529185939093448,
+      "context": {
+        "avg_sentiment_15m": 0.8164,
+        "latest_price_usd": 2.8e-05,
+        "liquidity_usd": 1000000.0,
+        "mention_count_1h": 1,
+        "mention_count_5m": 1,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.8164,
+        "sentiment_avg_5m": 0.8164,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 1,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 1,
+          "twitter": 0
+        },
+        "volume_24h": 5000000.0
+      },
+      "id": "backtest:BONK:1780049117675:17",
+      "reasons": [
+        "positive_sentiment_momentum"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T10:05:17.675301+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.18529185939093448,
+        "sentiment_signal": 0.9264592969546723,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.18529185939093448,
+      "confidence": 0.18529185939093448,
+      "context": {
+        "avg_sentiment_15m": 0.8164,
+        "latest_price_usd": 2.8e-05,
+        "liquidity_usd": 1000000.0,
+        "mention_count_1h": 2,
+        "mention_count_5m": 2,
+        "price_change_5m": null,
+        "sentiment_avg_1h": 0.8164,
+        "sentiment_avg_5m": 0.8164,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 2,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 2,
+          "twitter": 0
+        },
+        "volume_24h": 5000000.0
+      },
+      "id": "backtest:BONK:1780049117678:18",
+      "reasons": [
+        "positive_sentiment_momentum"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T10:05:17.678342+00:00"
+    },
+    {
+      "action": "STRONG_SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.9999999999999815,
+        "raw_score_before_clip": -0.5499999999999898,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.5499999999999898,
+      "confidence": 0.5499999999999898,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.1768,
+        "liquidity_usd": 259804.81,
+        "mention_count_1h": 5,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.807826,
+        "sentiment_avg_1h": 0.605527,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 18884.59
+      },
+      "id": "backtest:JUP:1780052232748:19",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JUP",
+      "timestamp": "2026-05-29T10:57:12.748854+00:00"
+    },
+    {
+      "action": "STRONG_SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.9999999999999793,
+        "raw_score_before_clip": -0.5947144312228813,
+        "sentiment_signal": 0.0,
+        "velocity_signal": -0.44714431222892537
+      },
+      "composite_score": -0.5947144312228813,
+      "confidence": 0.5947144312228813,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 5.458e-06,
+        "liquidity_usd": 776558.08,
+        "mention_count_1h": 25,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.805071,
+        "sentiment_avg_1h": 0.8164,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 3266.02
+      },
+      "id": "backtest:BONK:1780052233113:20",
+      "reasons": [
+        "velocity_drop",
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T10:57:13.113895+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.9999999999999815,
+        "raw_score_before_clip": -0.5499999999999898,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.5499999999999898,
+      "confidence": 0.5499999999999898,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.1768,
+        "liquidity_usd": 259804.81,
+        "mention_count_1h": 5,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.807826,
+        "sentiment_avg_1h": 0.605527,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 18881.79
+      },
+      "id": "backtest:JUP:1780052478255:21",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "JUP",
+      "timestamp": "2026-05-29T11:01:18.255981+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 5.458e-06,
+        "liquidity_usd": 776558.08,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.0,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 3265.48
+      },
+      "id": "backtest:BONK:1780053093132:22",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T11:11:33.132463+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.2757532877792192,
+        "raw_score_before_clip": 0.15166430827857058,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.15166430827857058,
+      "confidence": 0.15166430827857058,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5374,
+        "liquidity_usd": 1144726.17,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.014154,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 496871.19
+      },
+      "id": "backtest:JTO:1780053645328:23",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T11:20:45.328518+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.3102481813997591,
+        "raw_score_before_clip": 0.17063649976986753,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.17063649976986753,
+      "confidence": 0.17063649976986753,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5384,
+        "liquidity_usd": 1146410.0,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.016041,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 497042.32
+      },
+      "id": "backtest:JTO:1780053767838:24",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T11:22:47.838116+00:00"
+    },
+    {
+      "action": "SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.34106744863649086,
+        "raw_score_before_clip": -0.18758709675007,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.18758709675007,
+      "confidence": 0.18758709675007,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5308,
+        "liquidity_usd": 1138286.31,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.017765,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 505913.89
+      },
+      "id": "backtest:JTO:1780054160139:25",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T11:29:20.139000+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.24439218193427262,
+        "raw_score_before_clip": -0.13441570006384995,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.13441570006384995,
+      "confidence": 0.13441570006384995,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5305,
+        "liquidity_usd": 1137974.56,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.012472,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 506253.83
+      },
+      "id": "backtest:JTO:1780054221669:26",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T11:30:21.669799+00:00"
+    },
+    {
+      "action": "STRONG_BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.9746007033831062,
+        "raw_score_before_clip": 0.5360303868607085,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.5360303868607085,
+      "confidence": 0.5360303868607085,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.04656,
+        "liquidity_usd": 10408.67,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.108835,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 3939.59
+      },
+      "id": "backtest:PYTH:1780054467456:27",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "PYTH",
+      "timestamp": "2026-05-29T11:34:27.456484+00:00"
+    },
+    {
+      "action": "SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.32544038790293256,
+        "raw_score_before_clip": -0.17899221334661292,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.17899221334661292,
+      "confidence": 0.17899221334661292,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.524,
+        "liquidity_usd": 1130614.14,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.016886,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 520818.34
+      },
+      "id": "backtest:JTO:1780054652199:28",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T11:37:32.199784+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.2825581416751252,
+        "raw_score_before_clip": -0.15540697792131888,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.15540697792131888,
+      "confidence": 0.15540697792131888,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5225,
+        "liquidity_usd": 1128547.78,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.014523,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 522034.38
+      },
+      "id": "backtest:JTO:1780054713838:29",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T11:38:33.838064+00:00"
+    },
+    {
+      "action": "SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.2836251780967477,
+        "raw_score_before_clip": -0.15599384795321125,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.15599384795321125,
+      "confidence": 0.15599384795321125,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5204,
+        "liquidity_usd": 1125033.08,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.014581,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 530863.21
+      },
+      "id": "backtest:JTO:1780055512796:30",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T11:51:52.796917+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.26958848273049124,
+        "raw_score_before_clip": -0.1482736655017702,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.1482736655017702,
+      "confidence": 0.1482736655017702,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5209,
+        "liquidity_usd": 1124892.17,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.013821,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 533174.7
+      },
+      "id": "backtest:JTO:1780055573996:31",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T11:52:53.996146+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.9712220644526679,
+        "raw_score_before_clip": -0.5341721354489674,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.5341721354489674,
+      "confidence": 0.5341721354489674,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.04164,
+        "liquidity_usd": 9278.26,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.10567,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 3974.47
+      },
+      "id": "backtest:PYTH:1780055696951:32",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "liquidity_below_floor"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "PYTH",
+      "timestamp": "2026-05-29T11:54:56.951197+00:00"
+    },
+    {
+      "action": "STRONG_SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.9999999999999815,
+        "raw_score_before_clip": -0.5499999999999898,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.5499999999999898,
+      "confidence": 0.5499999999999898,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.1768,
+        "liquidity_usd": 259804.81,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.807826,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 18881.79
+      },
+      "id": "backtest:JUP:1780058277907:33",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JUP",
+      "timestamp": "2026-05-29T12:37:57.907746+00:00"
+    },
+    {
+      "action": "SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.28447094938433953,
+        "raw_score_before_clip": -0.15645902216138677,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.15645902216138677,
+      "confidence": 0.15645902216138677,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.512,
+        "liquidity_usd": 1114494.29,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.014627,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 550069.69
+      },
+      "id": "backtest:JTO:1780058586571:34",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T12:43:06.571703+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.28447094938433953,
+        "raw_score_before_clip": -0.15645902216138677,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.15645902216138677,
+      "confidence": 0.15645902216138677,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.512,
+        "liquidity_usd": 1114436.72,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.014627,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 550069.69
+      },
+      "id": "backtest:JTO:1780058647989:35",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T12:44:07.989993+00:00"
+    },
+    {
+      "action": "SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.32774519605778146,
+        "raw_score_before_clip": -0.1802598578317798,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.1802598578317798,
+      "confidence": 0.1802598578317798,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5026,
+        "liquidity_usd": 1104220.58,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.017015,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 548716.6
+      },
+      "id": "backtest:JTO:1780059876163:36",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T13:04:36.163196+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.37907587263212345,
+        "raw_score_before_clip": -0.2084917299476679,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.2084917299476679,
+      "confidence": 0.2084917299476679,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5011,
+        "liquidity_usd": 1102663.91,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.019949,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 550089.78
+      },
+      "id": "backtest:JTO:1780059937638:37",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T13:05:37.638684+00:00"
+    },
+    {
+      "action": "STRONG_SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.9999999999999815,
+        "raw_score_before_clip": -0.5499999999999898,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.5499999999999898,
+      "confidence": 0.5499999999999898,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.1768,
+        "liquidity_usd": 259804.81,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.807826,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 14161.48
+      },
+      "id": "backtest:JUP:1780063317511:38",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JUP",
+      "timestamp": "2026-05-29T14:01:57.511159+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.0,
+        "raw_score_before_clip": 0.0,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0,
+      "confidence": 0.0,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.1768,
+        "liquidity_usd": 259804.81,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.0,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 9466.22
+      },
+      "id": "backtest:JUP:1780063562669:39",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JUP",
+      "timestamp": "2026-05-29T14:06:02.669969+00:00"
+    },
+    {
+      "action": "STRONG_SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.853205707860609,
+        "raw_score_before_clip": -0.46926313932333497,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.46926313932333497,
+      "confidence": 0.46926313932333497,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.4728,
+        "liquidity_usd": 1036810.79,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.063391,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 551970.06
+      },
+      "id": "backtest:JTO:1780065159685:40",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T14:32:39.685088+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.8542847572516094,
+        "raw_score_before_clip": -0.46985661648838517,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.46985661648838517,
+      "confidence": 0.46985661648838517,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.4727,
+        "liquidity_usd": 1036727.56,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.06359,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 552157.88
+      },
+      "id": "backtest:JTO:1780065220863:41",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T14:33:40.863932+00:00"
+    },
+    {
+      "action": "STRONG_BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.8353487203441229,
+        "raw_score_before_clip": 0.4594417961892676,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.4594417961892676,
+      "confidence": 0.4594417961892676,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5013,
+        "liquidity_usd": 1099478.15,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.060279,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 548716.95
+      },
+      "id": "backtest:JTO:1780065466163:42",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T14:37:46.163418+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.8729774460612941,
+        "raw_score_before_clip": 0.4801375953337118,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.4801375953337118,
+      "confidence": 0.4801375953337118,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5045,
+        "liquidity_usd": 1102823.46,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.067273,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 548869.7
+      },
+      "id": "backtest:JTO:1780065527251:43",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T14:38:47.251939+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.4063403761199825,
+        "raw_score_before_clip": 0.2234872068659904,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.2234872068659904,
+      "confidence": 0.2234872068659904,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5117,
+        "liquidity_usd": 1113290.5,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.021561,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 550480.34
+      },
+      "id": "backtest:JTO:1780066325928:44",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T14:52:05.928370+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.31167539938528643,
+        "raw_score_before_clip": 0.17142146966190755,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.17142146966190755,
+      "confidence": 0.17142146966190755,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.1828,
+        "liquidity_usd": 4702782.96,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.01612,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 279269.55
+      },
+      "id": "backtest:WIF:1780066326283:45",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "WIF",
+      "timestamp": "2026-05-29T14:52:06.283509+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.29868939505484415,
+        "raw_score_before_clip": 0.16427916728016428,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.16427916728016428,
+      "confidence": 0.16427916728016428,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.0004878,
+        "liquidity_usd": 8365845.67,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.015404,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 83020.94
+      },
+      "id": "backtest:MEW:1780066326283:46",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "MEW",
+      "timestamp": "2026-05-29T14:52:06.283509+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.4096744891939617,
+        "raw_score_before_clip": 0.22532096905667895,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.22532096905667895,
+      "confidence": 0.22532096905667895,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5118,
+        "liquidity_usd": 1113625.21,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.021761,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 554048.32
+      },
+      "id": "backtest:JTO:1780066387402:47",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T14:53:07.402912+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.41731797964032824,
+        "raw_score_before_clip": 0.22952488880218055,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.22952488880218055,
+      "confidence": 0.22952488880218055,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.184,
+        "liquidity_usd": 4729277.95,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.022222,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 282659.31
+      },
+      "id": "backtest:WIF:1780066387757:48",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "WIF",
+      "timestamp": "2026-05-29T14:53:07.757057+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.34119115694804697,
+        "raw_score_before_clip": 0.18765513632142586,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.18765513632142586,
+      "confidence": 0.18765513632142586,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.05097,
+        "liquidity_usd": 3222743.54,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.017772,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 235104.47
+      },
+      "id": "backtest:POPCAT:1780066387757:49",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "POPCAT",
+      "timestamp": "2026-05-29T14:53:07.757057+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.32870884431891767,
+        "raw_score_before_clip": 0.18078986437540473,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.18078986437540473,
+      "confidence": 0.18078986437540473,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.0004886,
+        "liquidity_usd": 8373942.21,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.017069,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 85480.86
+      },
+      "id": "backtest:MEW:1780066387757:50",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "MEW",
+      "timestamp": "2026-05-29T14:53:07.757057+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.31943699431903266,
+        "raw_score_before_clip": 0.17569034687546797,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.17569034687546797,
+      "confidence": 0.17569034687546797,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 5.405e-06,
+        "liquidity_usd": 769092.78,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.016551,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 2534.28
+      },
+      "id": "backtest:BONK:1780066449261:51",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T14:54:09.261744+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.2783937241436584,
+        "raw_score_before_clip": 0.15311654827901214,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.15311654827901214,
+      "confidence": 0.15311654827901214,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.05108,
+        "liquidity_usd": 3228222.1,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.014297,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 235863.69
+      },
+      "id": "backtest:POPCAT:1780066449261:52",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "POPCAT",
+      "timestamp": "2026-05-29T14:54:09.261744+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.27286805924634006,
+        "raw_score_before_clip": 0.15007743258548703,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.15007743258548703,
+      "confidence": 0.15007743258548703,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.0004926,
+        "liquidity_usd": 10070434.16,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.013998,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 320100.1
+      },
+      "id": "backtest:BOME:1780066449550:53",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BOME",
+      "timestamp": "2026-05-29T14:54:09.550761+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.15517616070476023,
+        "raw_score_before_clip": 0.08534688838761813,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.08534688838761813,
+      "confidence": 0.08534688838761813,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.0004896,
+        "liquidity_usd": 10033212.86,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.007822,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 320118.89
+      },
+      "id": "backtest:BOME:1780066511106:54",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BOME",
+      "timestamp": "2026-05-29T14:55:11.106930+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.2990172422601685,
+        "raw_score_before_clip": 0.1644594832430927,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.1644594832430927,
+      "confidence": 0.1644594832430927,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 5.399e-06,
+        "liquidity_usd": 768344.61,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.015422,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 2560.42
+      },
+      "id": "backtest:BONK:1780066694670:55",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T14:58:14.670296+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.38612668525758537,
+        "raw_score_before_clip": 0.21236967689167197,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.21236967689167197,
+      "confidence": 0.21236967689167197,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.1804,
+        "liquidity_usd": 264262.65,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.020362,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 7581.3
+      },
+      "id": "backtest:JUP:1780067308311:56",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JUP",
+      "timestamp": "2026-05-29T15:08:28.311127+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.4287629473198249,
+        "raw_score_before_clip": 0.2358196210259037,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.2358196210259037,
+      "confidence": 0.2358196210259037,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.5222,
+        "liquidity_usd": 1128714.49,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.022919,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 515542.57
+      },
+      "id": "backtest:JTO:1780067369415:57",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T15:09:29.415538+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.569255001436927,
+        "raw_score_before_clip": 0.3130902507903099,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.3130902507903099,
+      "confidence": 0.3130902507903099,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.527,
+        "liquidity_usd": 1134264.81,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.032321,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 520253.88
+      },
+      "id": "backtest:JTO:1780067430583:58",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "JTO",
+      "timestamp": "2026-05-29T15:10:30.583785+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.29358050901358934,
+        "raw_score_before_clip": 0.16146927995747415,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.16146927995747415,
+      "confidence": 0.16146927995747415,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.0004967,
+        "liquidity_usd": 10145148.92,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.015124,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 319648.39
+      },
+      "id": "backtest:BOME:1780067431066:59",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BOME",
+      "timestamp": "2026-05-29T15:10:31.066955+00:00"
+    },
+    {
+      "action": "BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.2879779926808475,
+        "raw_score_before_clip": 0.15838789597446615,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.15838789597446615,
+      "confidence": 0.15838789597446615,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 5.479e-06,
+        "liquidity_usd": 779367.15,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.014818,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 2607.55
+      },
+      "id": "backtest:BONK:1780067492056:60",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T15:11:32.056537+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.33045593945339086,
+        "raw_score_before_clip": 0.181750766699365,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.181750766699365,
+      "confidence": 0.181750766699365,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.0004977,
+        "liquidity_usd": 10160302.95,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.017167,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 321768.31
+      },
+      "id": "backtest:BOME:1780067492329:61",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "BOME",
+      "timestamp": "2026-05-29T15:11:32.329764+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.076808418477368,
+        "raw_score_before_clip": 0.0422446301625524,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.0422446301625524,
+      "confidence": 0.0422446301625524,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 5.479e-06,
+        "liquidity_usd": 779367.15,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.003848,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 2588.52
+      },
+      "id": "backtest:BONK:1780067676871:62",
+      "reasons": [],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T15:14:36.871473+00:00"
+    },
+    {
+      "action": "STRONG_BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.9825811166283722,
+        "raw_score_before_clip": 0.5404196141456048,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.5404196141456048,
+      "confidence": 0.5404196141456048,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 6.12752e-06,
+        "liquidity_usd": 780000.0,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.118365,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 5000.0
+      },
+      "id": "backtest:BONK:1780068000000:63",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T15:20:00+00:00"
+    },
+    {
+      "action": "STRONG_SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.9287615025105115,
+        "raw_score_before_clip": -0.5108188263807814,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.5108188263807814,
+      "confidence": 0.5108188263807814,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.171212,
+        "liquidity_usd": 4770000.0,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.082465,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 100000.0
+      },
+      "id": "backtest:WIF:1780068000000:64",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "WIF",
+      "timestamp": "2026-05-29T15:20:00+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.9825811166283722,
+        "raw_score_before_clip": 0.5404196141456048,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": 0.5404196141456048,
+      "confidence": 0.5404196141456048,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 6.12752e-06,
+        "liquidity_usd": 780000.0,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.118365,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 5000.0
+      },
+      "id": "backtest:BONK:1780068000000:65",
+      "reasons": [
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T15:20:00+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.9287615025105115,
+        "raw_score_before_clip": -0.5108188263807814,
+        "sentiment_signal": 0.0,
+        "velocity_signal": 0.0
+      },
+      "composite_score": -0.5108188263807814,
+      "confidence": 0.5108188263807814,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.171212,
+        "liquidity_usd": 4770000.0,
+        "mention_count_1h": 0,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.082465,
+        "sentiment_avg_1h": 0.0,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 100000.0
+      },
+      "id": "backtest:WIF:1780068000000:66",
+      "reasons": [
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "WIF",
+      "timestamp": "2026-05-29T15:20:00+00:00"
+    },
+    {
+      "action": "STRONG_BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.5122238488472646,
+        "raw_score_before_clip": 0.4430736176246088,
+        "sentiment_signal": 0.3068298383261101,
+        "velocity_signal": 0.9998453309339119
+      },
+      "composite_score": 0.4430736176246088,
+      "confidence": 0.4430736176246088,
+      "context": {
+        "avg_sentiment_15m": 0.158521,
+        "latest_price_usd": 6.30085e-06,
+        "liquidity_usd": 790000.0,
+        "mention_count_1h": 20,
+        "mention_count_5m": 20,
+        "price_change_5m": 0.028287,
+        "sentiment_avg_1h": 0.158521,
+        "sentiment_avg_5m": 0.158521,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 20,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 20
+        },
+        "volume_24h": 8000.0
+      },
+      "id": "backtest:BONK:1780068300000:67",
+      "reasons": [
+        "positive_sentiment_momentum",
+        "velocity_spike",
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T15:25:00+00:00"
+    },
+    {
+      "action": "SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.36463385737431575,
+        "raw_score_before_clip": -0.26136825804132213,
+        "sentiment_signal": -0.8038233065262268,
+        "velocity_signal": 0.9994502481979695
+      },
+      "composite_score": -0.26136825804132213,
+      "confidence": 0.26136825804132213,
+      "context": {
+        "avg_sentiment_15m": -0.554662,
+        "latest_price_usd": 0.16794,
+        "liquidity_usd": 4800000.0,
+        "mention_count_1h": 15,
+        "mention_count_5m": 15,
+        "price_change_5m": -0.019111,
+        "sentiment_avg_1h": -0.554662,
+        "sentiment_avg_5m": -0.554662,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 15,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 15
+        },
+        "volume_24h": 120000.0
+      },
+      "id": "backtest:WIF:1780068300000:68",
+      "reasons": [
+        "negative_sentiment_momentum",
+        "velocity_spike",
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "WIF",
+      "timestamp": "2026-05-29T15:25:00+00:00"
+    },
+    {
+      "action": "STRONG_SELL",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.9974693496294647,
+        "raw_score_before_clip": -0.5891679719547415,
+        "sentiment_signal": 0.0,
+        "velocity_signal": -0.40559829658535834
+      },
+      "composite_score": -0.5891679719547415,
+      "confidence": 0.5891679719547415,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 5.25e-06,
+        "liquidity_usd": 790000.0,
+        "mention_count_1h": 20,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.166779,
+        "sentiment_avg_1h": 0.158521,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 28000.0
+      },
+      "id": "backtest:BONK:1780071474000:69",
+      "reasons": [
+        "velocity_drop",
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T16:17:54+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": -0.9860319312278287,
+        "raw_score_before_clip": -0.5828773918338417,
+        "sentiment_signal": 0.0,
+        "velocity_signal": -0.40559829658535834
+      },
+      "composite_score": -0.5828773918338417,
+      "confidence": 0.5828773918338417,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 5.52e-06,
+        "liquidity_usd": 790000.0,
+        "mention_count_1h": 20,
+        "mention_count_5m": 0,
+        "price_change_5m": -0.123928,
+        "sentiment_avg_1h": 0.158521,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 28000.0
+      },
+      "id": "backtest:BONK:1780071474000:70",
+      "reasons": [
+        "velocity_drop",
+        "price_breaking_5m_low"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "BONK",
+      "timestamp": "2026-05-29T16:17:54+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.24051437678870569,
+        "raw_score_before_clip": 0.0966497167745312,
+        "sentiment_signal": 0.0,
+        "velocity_signal": -0.3563319045925693
+      },
+      "composite_score": 0.0966497167745312,
+      "confidence": 0.0966497167745312,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.17,
+        "liquidity_usd": 4850000.0,
+        "mention_count_1h": 15,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.012266,
+        "sentiment_avg_1h": -0.554662,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 180000.0
+      },
+      "id": "backtest:WIF:1780071494000:71",
+      "reasons": [
+        "velocity_drop",
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "WIF",
+      "timestamp": "2026-05-29T16:18:14+00:00"
+    },
+    {
+      "action": "STRONG_BUY",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.9461287247606601,
+        "raw_score_before_clip": 0.48473760815910616,
+        "sentiment_signal": 0.0,
+        "velocity_signal": -0.3563319045925693
+      },
+      "composite_score": 0.48473760815910616,
+      "confidence": 0.48473760815910616,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.183,
+        "liquidity_usd": 4850000.0,
+        "mention_count_1h": 15,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.089675,
+        "sentiment_avg_1h": -0.554662,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 180000.0
+      },
+      "id": "backtest:WIF:1780071494000:72",
+      "reasons": [
+        "velocity_drop",
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": true
+      },
+      "ticker": "WIF",
+      "timestamp": "2026-05-29T16:18:14+00:00"
+    },
+    {
+      "action": "HOLD",
+      "components": {
+        "confluence_bonus": 0.0,
+        "manipulation_penalty": 0.0,
+        "price_momentum_signal": 0.9461287247606601,
+        "raw_score_before_clip": 0.48473760815910616,
+        "sentiment_signal": 0.0,
+        "velocity_signal": -0.3563319045925693
+      },
+      "composite_score": 0.48473760815910616,
+      "confidence": 0.48473760815910616,
+      "context": {
+        "avg_sentiment_15m": 0.0,
+        "latest_price_usd": 0.183,
+        "liquidity_usd": 4850000.0,
+        "mention_count_1h": 15,
+        "mention_count_5m": 0,
+        "price_change_5m": 0.089675,
+        "sentiment_avg_1h": -0.554662,
+        "sentiment_avg_5m": 0.0,
+        "sentiment_momentum_5m": 0.0,
+        "social_post_count_15m": 0,
+        "source_breakdown": {
+          "reddit": 0,
+          "telegram": 0,
+          "twitter": 0
+        },
+        "volume_24h": 180000.0
+      },
+      "id": "backtest:WIF:1780071494000:73",
+      "reasons": [
+        "velocity_drop",
+        "price_breaking_5m_high"
+      ],
+      "risk_gate": {
+        "checks_failed": [
+          "cooldown_active"
+        ],
+        "checks_run": [
+          "liquidity_floor",
+          "manipulation_flag",
+          "price_gap",
+          "market_freshness",
+          "cooldown",
+          "daily_quota"
+        ],
+        "passed": false
+      },
+      "ticker": "WIF",
+      "timestamp": "2026-05-29T16:18:14+00:00"
+    }
+  ],
+  "inputs": {
+    "end_ts": "2026-05-29T17:00:00+00:00",
+    "risk_config": {
+      "cooldown_minutes": 5.0,
+      "max_daily_decisions_per_ticker": 50,
+      "max_market_staleness_seconds": 300.0,
+      "max_price_gap_pct": 25.0,
+      "min_liquidity_usd": 10000.0
+    },
+    "start_ts": "2026-05-27T22:00:00+00:00",
+    "thresholds": {
+      "buy": 0.15,
+      "sell": -0.15,
+      "strong_buy": 0.4,
+      "strong_sell": -0.4
+    },
+    "ticker_filter": [],
+    "tickers": [
+      "2Z",
+      "9BIT",
+      "AINTI",
+      "ALCH",
+      "ANA",
+      "ARC",
+      "ARCANE",
+      "ASTEROID",
+      "AURA",
+      "BAN",
+      "BC",
+      "BERT",
+      "BIRB",
+      "BOME",
+      "BONK",
+      "BUTTCOIN",
+      "CARDS",
+      "COAR",
+      "CRCLX",
+      "CWU",
+      "DBR",
+      "DOOD",
+      "DRIFT",
+      "EITHER",
+      "FARTBOY",
+      "FARTCOIN",
+      "FIDA",
+      "FO",
+      "FROG",
+      "GIGA",
+      "GMT",
+      "GOAT",
+      "GOHOME",
+      "GRASS",
+      "HNT",
+      "INC",
+      "INF",
+      "IO",
+      "JELLYJELLY",
+      "JTO",
+      "JUP",
+      "KMNO",
+      "LAYER",
+      "MANIFEST",
+      "MARSMI",
+      "ME",
+      "MELANIA",
+      "MET",
+      "MEW",
+      "MNGO",
+      "MONJI",
+      "MOODENG",
+      "NEET",
+      "NOS",
+      "NYC",
+      "ONYC",
+      "ORCA",
+      "ORE",
+      "OZA",
+      "PENGU",
+      "PIPPIN",
+      "PNUT",
+      "PONKE",
+      "POPCAT",
+      "PREOPAI",
+      "PRESPAX",
+      "PRIME",
+      "PRIZE",
+      "PRL",
+      "PUMP",
+      "PUMPCADE",
+      "PYTH",
+      "PYTHIA",
+      "QKA",
+      "RAY",
+      "READY",
+      "RIV",
+      "ROSA",
+      "SKR",
+      "SLX",
+      "SOL",
+      "SONIC",
+      "SOS",
+      "SWOP",
+      "TDCCP",
+      "THEROS",
+      "TNSR",
+      "TROLL",
+      "TRUMP",
+      "UFD",
+      "UNT",
+      "USELESS",
+      "VINE",
+      "W",
+      "WET",
+      "WIF",
+      "WOULD",
+      "YZY",
+      "ZBCN",
+      "ZEREBRO"
+    ],
+    "weights": {
+      "w1_sentiment": 0.2,
+      "w2_velocity": 0.1,
+      "w3_price_momentum": 0.55,
+      "w4_confluence": 0.1,
+      "w5_manipulation": 0.05
+    }
+  },
+  "metrics": {
+    "bad": 2,
+    "decisions_by_action": {
+      "BUY": 15,
+      "HOLD": 41,
+      "SELL": 6,
+      "STRONG_BUY": 5,
+      "STRONG_SELL": 7
+    },
+    "good": 3,
+    "hit_rate": 0.6,
+    "hypothetical_cumulative_return": -0.002080715662990668,
+    "outcomes": [
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:SOL:1779920015428:0",
+        "entry_price": 82.38,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "SOL"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JUP:1779920015428:1",
+        "entry_price": 0.1913,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "JUP"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JTO:1779920015428:2",
+        "entry_price": 0.5509,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:PYTH:1779920015428:3",
+        "entry_price": 0.04009,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "PYTH"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:DRIFT:1779920015428:4",
+        "entry_price": 0.03216,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "DRIFT"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:TNSR:1779920015788:5",
+        "entry_price": 0.03696,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "TNSR"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:BONK:1779920015788:6",
+        "entry_price": 5.731e-06,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:WIF:1779920015788:7",
+        "entry_price": 0.1872,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "WIF"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:POPCAT:1779920015788:8",
+        "entry_price": 0.05268,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "POPCAT"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:MEW:1779920015788:9",
+        "entry_price": 0.0005175,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "MEW"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:BOME:1779920016291:10",
+        "entry_price": 0.0005016,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "BOME"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:JUP:1780010582514:11",
+        "entry_price": 0.92,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "JUP"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JUP:1780010583628:12",
+        "entry_price": 0.92,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "JUP"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:BONK:1780010583642:13",
+        "entry_price": 2.8e-05,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:BONK:1780010583642:14",
+        "entry_price": 2.8e-05,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:JUP:1780049117657:15",
+        "entry_price": 0.92,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "JUP"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JUP:1780049117661:16",
+        "entry_price": 0.92,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "JUP"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:BONK:1780049117675:17",
+        "entry_price": 2.8e-05,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:BONK:1780049117678:18",
+        "entry_price": 2.8e-05,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "STRONG_SELL",
+        "classification": "stale",
+        "decision_id": "backtest:JUP:1780052232748:19",
+        "entry_price": 0.1768,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": 0.0
+        },
+        "ticker": "JUP"
+      },
+      {
+        "action": "STRONG_SELL",
+        "classification": "stale",
+        "decision_id": "backtest:BONK:1780052233113:20",
+        "entry_price": 5.458e-06,
+        "returns": {
+          "15m": 0.0,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JUP:1780052478255:21",
+        "entry_price": 0.1768,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "JUP"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:BONK:1780053093132:22",
+        "entry_price": 5.458e-06,
+        "returns": {
+          "15m": null,
+          "1h": -0.008611212898497566,
+          "5m": 0.0
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "BUY",
+        "classification": "bad",
+        "decision_id": "backtest:JTO:1780053645328:23",
+        "entry_price": 0.5374,
+        "returns": {
+          "15m": -0.01432824711574254,
+          "1h": -0.03628582061778929,
+          "5m": -0.00465202828433187
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JTO:1780053767838:24",
+        "entry_price": 0.5384,
+        "returns": {
+          "15m": -0.026745913818722083,
+          "1h": -0.04067607726597331,
+          "5m": -0.008543833580980568
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "SELL",
+        "classification": "good",
+        "decision_id": "backtest:JTO:1780054160139:25",
+        "entry_price": 0.5308,
+        "returns": {
+          "15m": -0.00923134890730975,
+          "1h": -0.028447626224566692,
+          "5m": -0.001130369253956377
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JTO:1780054221669:26",
+        "entry_price": 0.5305,
+        "returns": {
+          "15m": -0.006786050895381596,
+          "1h": -0.027898209236569133,
+          "5m": -0.0015080113100848689
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "STRONG_BUY",
+        "classification": "stale",
+        "decision_id": "backtest:PYTH:1780054467456:27",
+        "entry_price": 0.04656,
+        "returns": {
+          "15m": null,
+          "1h": -0.10824742268041229,
+          "5m": null
+        },
+        "ticker": "PYTH"
+      },
+      {
+        "action": "SELL",
+        "classification": "neutral",
+        "decision_id": "backtest:JTO:1780054652199:28",
+        "entry_price": 0.524,
+        "returns": {
+          "15m": -0.0059160305343511285,
+          "1h": -0.00839694656488563,
+          "5m": -0.004389312977099177
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JTO:1780054713838:29",
+        "entry_price": 0.5225,
+        "returns": {
+          "15m": -0.009377990430622039,
+          "1h": -0.005550239234449787,
+          "5m": -0.001531100478468731
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "SELL",
+        "classification": "good",
+        "decision_id": "backtest:JTO:1780055512796:30",
+        "entry_price": 0.5204,
+        "returns": {
+          "15m": -0.0073020753266718405,
+          "1h": -0.017486548808608757,
+          "5m": -0.009031514219830759
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JTO:1780055573996:31",
+        "entry_price": 0.5209,
+        "returns": {
+          "15m": -0.008254943367249148,
+          "1h": -0.02092532155884051,
+          "5m": -0.009982722211556886
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:PYTH:1780055696951:32",
+        "entry_price": 0.04164,
+        "returns": {
+          "15m": 0.006964457252641656,
+          "1h": -0.015129682997118287,
+          "5m": 0.006964457252641656
+        },
+        "ticker": "PYTH"
+      },
+      {
+        "action": "STRONG_SELL",
+        "classification": "stale",
+        "decision_id": "backtest:JUP:1780058277907:33",
+        "entry_price": 0.1768,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "JUP"
+      },
+      {
+        "action": "SELL",
+        "classification": "good",
+        "decision_id": "backtest:JTO:1780058586571:34",
+        "entry_price": 0.512,
+        "returns": {
+          "15m": -0.0011718750000000878,
+          "1h": -0.017187500000000057,
+          "5m": 0.004882812499999896
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JTO:1780058647989:35",
+        "entry_price": 0.512,
+        "returns": {
+          "15m": -0.0013671875000000663,
+          "1h": -0.023242187500000042,
+          "5m": 0.004882812499999896
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "SELL",
+        "classification": "neutral",
+        "decision_id": "backtest:JTO:1780059876163:36",
+        "entry_price": 0.5026,
+        "returns": {
+          "15m": 0.0023875845602864677,
+          "1h": 0.0011937922801431235,
+          "5m": -0.0027855153203343967
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JTO:1780059937638:37",
+        "entry_price": 0.5011,
+        "returns": {
+          "15m": 0.005388146078627092,
+          "1h": 0.004190780283376553,
+          "5m": 0.00019956096587505286
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "STRONG_SELL",
+        "classification": "stale",
+        "decision_id": "backtest:JUP:1780063317511:38",
+        "entry_price": 0.1768,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": 0.0
+        },
+        "ticker": "JUP"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JUP:1780063562669:39",
+        "entry_price": 0.1768,
+        "returns": {
+          "15m": 0.0,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "JUP"
+      },
+      {
+        "action": "STRONG_SELL",
+        "classification": "stale",
+        "decision_id": "backtest:JTO:1780065159685:40",
+        "entry_price": 0.4728,
+        "returns": {
+          "15m": 0.05943316412859563,
+          "1h": null,
+          "5m": 0.06027918781725882
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JTO:1780065220863:41",
+        "entry_price": 0.4727,
+        "returns": {
+          "15m": 0.05944573725407238,
+          "1h": null,
+          "5m": 0.06727311191030239
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "STRONG_BUY",
+        "classification": "stale",
+        "decision_id": "backtest:JTO:1780065466163:42",
+        "entry_price": 0.5013,
+        "returns": {
+          "15m": 0.02094554159186129,
+          "1h": null,
+          "5m": 0.008777179333732437
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JTO:1780065527251:43",
+        "entry_price": 0.5045,
+        "returns": {
+          "15m": 0.020416253716551216,
+          "1h": null,
+          "5m": 0.002378592666006125
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:JTO:1780066325928:44",
+        "entry_price": 0.5117,
+        "returns": {
+          "15m": -0.0013679890560876174,
+          "1h": null,
+          "5m": -0.0011725620480751318
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:WIF:1780066326283:45",
+        "entry_price": 0.1828,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": 0.010393873085339239
+        },
+        "ticker": "WIF"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:MEW:1780066326283:46",
+        "entry_price": 0.0004878,
+        "returns": {
+          "15m": -0.00123001230012292,
+          "1h": null,
+          "5m": 0.001025010250102526
+        },
+        "ticker": "MEW"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JTO:1780066387402:47",
+        "entry_price": 0.5118,
+        "returns": {
+          "15m": -0.00039077764751851887,
+          "1h": null,
+          "5m": -0.001367721766315033
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:WIF:1780066387757:48",
+        "entry_price": 0.184,
+        "returns": {
+          "15m": 0.01141304347826082,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "WIF"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:POPCAT:1780066387757:49",
+        "entry_price": 0.05097,
+        "returns": {
+          "15m": 0.014714537963507959,
+          "1h": null,
+          "5m": 0.002158132234647812
+        },
+        "ticker": "POPCAT"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:MEW:1780066387757:50",
+        "entry_price": 0.0004886,
+        "returns": {
+          "15m": -0.002865329512893831,
+          "1h": null,
+          "5m": 0.00020466639377825758
+        },
+        "ticker": "MEW"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:BONK:1780066449261:51",
+        "entry_price": 5.405e-06,
+        "returns": {
+          "15m": 0.009805735430157293,
+          "1h": null,
+          "5m": -0.001110083256244145
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:POPCAT:1780066449261:52",
+        "entry_price": 0.05108,
+        "returns": {
+          "15m": 0.013703993735317135,
+          "1h": null,
+          "5m": 0.0
+        },
+        "ticker": "POPCAT"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:BOME:1780066449550:53",
+        "entry_price": 0.0004926,
+        "returns": {
+          "15m": 0.006496142915144071,
+          "1h": null,
+          "5m": -0.005684125050751254
+        },
+        "ticker": "BOME"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:BOME:1780066511106:54",
+        "entry_price": 0.0004896,
+        "returns": {
+          "15m": 0.014501633986928126,
+          "1h": null,
+          "5m": 0.0004084967320261537
+        },
+        "ticker": "BOME"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:BONK:1780066694670:55",
+        "entry_price": 5.399e-06,
+        "returns": {
+          "15m": 0.014817558807186531,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:JUP:1780067308311:56",
+        "entry_price": 0.1804,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "JUP"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:JTO:1780067369415:57",
+        "entry_price": 0.5222,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": 0.008042895442359215
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:JTO:1780067430583:58",
+        "entry_price": 0.527,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": -0.003795066413662242
+        },
+        "ticker": "JTO"
+      },
+      {
+        "action": "BUY",
+        "classification": "stale",
+        "decision_id": "backtest:BOME:1780067431066:59",
+        "entry_price": 0.0004967,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": 0.005033219247030414
+        },
+        "ticker": "BOME"
+      },
+      {
+        "action": "BUY",
+        "classification": "bad",
+        "decision_id": "backtest:BONK:1780067492056:60",
+        "entry_price": 5.479e-06,
+        "returns": {
+          "15m": 0.1499999999999999,
+          "1h": -0.041795948165723795,
+          "5m": 0.0
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:BOME:1780067492329:61",
+        "entry_price": 0.0004977,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": 0.0030138637733574084
+        },
+        "ticker": "BOME"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:BONK:1780067676871:62",
+        "entry_price": 5.479e-06,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "STRONG_BUY",
+        "classification": "stale",
+        "decision_id": "backtest:BONK:1780068000000:63",
+        "entry_price": 6.12752e-06,
+        "returns": {
+          "15m": null,
+          "1h": -0.09914614721779778,
+          "5m": 0.028287137373684636
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "STRONG_SELL",
+        "classification": "stale",
+        "decision_id": "backtest:WIF:1780068000000:64",
+        "entry_price": 0.171212,
+        "returns": {
+          "15m": null,
+          "1h": -0.007078943064738399,
+          "5m": null
+        },
+        "ticker": "WIF"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:BONK:1780068000000:65",
+        "entry_price": 6.12752e-06,
+        "returns": {
+          "15m": null,
+          "1h": -0.09914614721779778,
+          "5m": 0.028287137373684636
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:WIF:1780068000000:66",
+        "entry_price": 0.171212,
+        "returns": {
+          "15m": null,
+          "1h": -0.007078943064738399,
+          "5m": null
+        },
+        "ticker": "WIF"
+      },
+      {
+        "action": "STRONG_BUY",
+        "classification": "stale",
+        "decision_id": "backtest:BONK:1780068300000:67",
+        "entry_price": 6.30085e-06,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "SELL",
+        "classification": "stale",
+        "decision_id": "backtest:WIF:1780068300000:68",
+        "entry_price": 0.16794,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": 0.0
+        },
+        "ticker": "WIF"
+      },
+      {
+        "action": "STRONG_SELL",
+        "classification": "stale",
+        "decision_id": "backtest:BONK:1780071474000:69",
+        "entry_price": 5.25e-06,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:BONK:1780071474000:70",
+        "entry_price": 5.52e-06,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "BONK"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:WIF:1780071494000:71",
+        "entry_price": 0.17,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "WIF"
+      },
+      {
+        "action": "STRONG_BUY",
+        "classification": "stale",
+        "decision_id": "backtest:WIF:1780071494000:72",
+        "entry_price": 0.183,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "WIF"
+      },
+      {
+        "action": "HOLD",
+        "classification": "hold",
+        "decision_id": "backtest:WIF:1780071494000:73",
+        "entry_price": 0.183,
+        "returns": {
+          "15m": null,
+          "1h": null,
+          "5m": null
+        },
+        "ticker": "WIF"
+      }
+    ],
+    "per_ticker": {
+      "BOME": {
+        "bad": 0,
+        "decisions_by_action": {
+          "BUY": 2,
+          "HOLD": 3,
+          "SELL": 0,
+          "STRONG_BUY": 0,
+          "STRONG_SELL": 0
+        },
+        "good": 0,
+        "hit_rate": null,
+        "hypothetical_cumulative_return": 0.0
+      },
+      "BONK": {
+        "bad": 1,
+        "decisions_by_action": {
+          "BUY": 4,
+          "HOLD": 8,
+          "SELL": 0,
+          "STRONG_BUY": 2,
+          "STRONG_SELL": 2
+        },
+        "good": 0,
+        "hit_rate": 0.0,
+        "hypothetical_cumulative_return": -0.0014094209538352159
+      },
+      "DRIFT": {
+        "bad": 0,
+        "decisions_by_action": {
+          "BUY": 0,
+          "HOLD": 1,
+          "SELL": 0,
+          "STRONG_BUY": 0,
+          "STRONG_SELL": 0
+        },
+        "good": 0,
+        "hit_rate": null,
+        "hypothetical_cumulative_return": 0.0
+      },
+      "JTO": {
+        "bad": 1,
+        "decisions_by_action": {
+          "BUY": 3,
+          "HOLD": 11,
+          "SELL": 5,
+          "STRONG_BUY": 1,
+          "STRONG_SELL": 1
+        },
+        "good": 3,
+        "hit_rate": 0.75,
+        "hypothetical_cumulative_return": 0.00034039008700128724
+      },
+      "JUP": {
+        "bad": 0,
+        "decisions_by_action": {
+          "BUY": 3,
+          "HOLD": 5,
+          "SELL": 0,
+          "STRONG_BUY": 0,
+          "STRONG_SELL": 3
+        },
+        "good": 0,
+        "hit_rate": null,
+        "hypothetical_cumulative_return": 0.0
+      },
+      "MEW": {
+        "bad": 0,
+        "decisions_by_action": {
+          "BUY": 1,
+          "HOLD": 2,
+          "SELL": 0,
+          "STRONG_BUY": 0,
+          "STRONG_SELL": 0
+        },
+        "good": 0,
+        "hit_rate": null,
+        "hypothetical_cumulative_return": 0.0
+      },
+      "POPCAT": {
+        "bad": 0,
+        "decisions_by_action": {
+          "BUY": 1,
+          "HOLD": 2,
+          "SELL": 0,
+          "STRONG_BUY": 0,
+          "STRONG_SELL": 0
+        },
+        "good": 0,
+        "hit_rate": null,
+        "hypothetical_cumulative_return": 0.0
+      },
+      "PYTH": {
+        "bad": 0,
+        "decisions_by_action": {
+          "BUY": 0,
+          "HOLD": 2,
+          "SELL": 0,
+          "STRONG_BUY": 1,
+          "STRONG_SELL": 0
+        },
+        "good": 0,
+        "hit_rate": null,
+        "hypothetical_cumulative_return": -0.001082474226804123
+      },
+      "SOL": {
+        "bad": 0,
+        "decisions_by_action": {
+          "BUY": 0,
+          "HOLD": 1,
+          "SELL": 0,
+          "STRONG_BUY": 0,
+          "STRONG_SELL": 0
+        },
+        "good": 0,
+        "hit_rate": null,
+        "hypothetical_cumulative_return": 0.0
+      },
+      "TNSR": {
+        "bad": 0,
+        "decisions_by_action": {
+          "BUY": 0,
+          "HOLD": 1,
+          "SELL": 0,
+          "STRONG_BUY": 0,
+          "STRONG_SELL": 0
+        },
+        "good": 0,
+        "hit_rate": null,
+        "hypothetical_cumulative_return": 0.0
+      },
+      "WIF": {
+        "bad": 0,
+        "decisions_by_action": {
+          "BUY": 1,
+          "HOLD": 5,
+          "SELL": 1,
+          "STRONG_BUY": 1,
+          "STRONG_SELL": 1
+        },
+        "good": 0,
+        "hit_rate": null,
+        "hypothetical_cumulative_return": 7.0789430647384e-05
+      }
+    },
+    "risk_gate_blocked": {
+      "cooldown_active": 159,
+      "liquidity_below_floor": 9
+    }
+  },
+  "run_id": "cb0751f6be9ec6ee"
+}

@@ -1,0 +1,21 @@
+[Unit]
+Description=mt-engine Dashboard API
+Documentation=file:///home/amal/mt-engine/DASHBOARD.md
+After=network-online.target redis.service docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=amal
+Group=amal
+WorkingDirectory=/home/amal/mt-engine
+EnvironmentFile=/home/amal/mt-engine/.env
+ExecStart=/home/amal/.local/bin/uvicorn dashboard.backend.main:app --host 127.0.0.1 --port 8090
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=mt-dashboard
+
+[Install]
+WantedBy=multi-user.target

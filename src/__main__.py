@@ -22,6 +22,7 @@ from src.redis_client import build_redis_client
 from src.scoring.loop import ScoringLoop
 from src.scoring.risk_config import RiskConfig
 from src.scoring.risk_gate import RiskSanityGate
+from src.scoring.decision_mapper import DecisionThresholds
 from src.scoring.scorer import CompositeScorer
 from src.scoring.weights import ScoringWeights
 from src.sentiment.batcher import FinBertBatcher
@@ -69,6 +70,19 @@ async def main() -> None:
         f"momentum={weights.w3_price_momentum}, confluence={weights.w4_confluence}, "
         f"manipulation={weights.w5_manipulation}"
     )
+    from src.scoring.decision_mapper import DecisionThresholds
+
+    thresholds = DecisionThresholds(
+        strong_buy=settings.decision_strong_buy_threshold,
+        buy=settings.decision_buy_threshold,
+        sell=settings.decision_sell_threshold,
+        strong_sell=settings.decision_strong_sell_threshold,
+    )
+    logger.info(
+        f"Decision thresholds: BUY>={thresholds.buy} STRONG_BUY>={thresholds.strong_buy} "
+        f"SELL<={thresholds.sell} STRONG_SELL<={thresholds.strong_sell}"
+    )
+
     scorer = CompositeScorer(weights)
     sentiment_scorer = VaderScorer()
 
@@ -93,17 +107,28 @@ async def main() -> None:
     # Tier 3 — LLM escalation (optional, off by default).
     llm_escalator: LlmEscalator | None = None
     if settings.llm_escalation_enabled:
-        from anthropic import AsyncAnthropic
+        provider = settings.llm_provider.lower()
+        if provider in ("deepseek", "openai"):
+            from src.sentiment.openai_compat import OpenAICompatClient
 
-        client = AsyncAnthropic(api_key=settings.anthropic_api_key or None)
+            api_key = settings.deepseek_api_key or settings.anthropic_api_key
+            client = OpenAICompatClient(
+                api_key=api_key,
+                base_url=settings.llm_base_url,
+            )
+        else:
+            from anthropic import AsyncAnthropic
+
+            client = AsyncAnthropic(api_key=settings.anthropic_api_key or None)
         llm_escalator = LlmEscalator(
             client=client,
             redis=redis_client,
             daily_cap=settings.llm_daily_cap,
             model=settings.llm_model,
+            provider=provider,
         )
         logger.info(
-            f"LLM escalation ENABLED (model={settings.llm_model}, "
+            f"LLM escalation ENABLED (provider={provider}, model={settings.llm_model}, "
             f"daily_cap={settings.llm_daily_cap}, "
             f"engagement_threshold={settings.llm_escalation_engagement_threshold})"
         )
@@ -140,6 +165,12 @@ async def main() -> None:
         handler=MarketMessageHandler(store, watchlist),
         heartbeat=heartbeat,
     )
+    thresholds = DecisionThresholds.from_env()
+    logger.info(
+        f"Decision thresholds: strong_buy={thresholds.strong_buy}, "
+        f"buy={thresholds.buy}, sell={thresholds.sell}, "
+        f"strong_sell={thresholds.strong_sell}"
+    )
     scoring_loop = ScoringLoop(
         store=store,
         scorer=scorer,
@@ -148,6 +179,7 @@ async def main() -> None:
         heartbeat=heartbeat,
         tickers=tickers,
         interval_seconds=settings.scoring_interval_seconds,
+        thresholds=thresholds,
     )
 
     # Manipulation detector — background task; sets TTL'd manipulation flags

@@ -23,6 +23,9 @@ import sys
 import time
 
 import redis
+from dotenv import load_dotenv
+
+load_dotenv()
 
 PRICE_HISTORY = {
     # ticker: [(age_seconds, price), ...] — most-recent last.
@@ -33,7 +36,12 @@ PRICE_HISTORY = {
 
 
 def main():
-    r = redis.Redis(host=os.getenv("REDIS_HOST", "localhost"), port=6379, decode_responses=False)
+    r = redis.Redis(
+        host=os.getenv("REDIS_HOST", "localhost"),
+        port=6379,
+        password=os.getenv("REDIS_PASSWORD") or None,
+        decode_responses=False,
+    )
     r.ping()
 
     now_ms = int(time.time() * 1000)

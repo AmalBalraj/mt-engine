@@ -1,9 +1,23 @@
-# Risk / sanity gate thresholds (Phase 4).
-# Loaded via src/scoring/risk_config.py (Pydantic). Every value here is a
-# safety floor on the noisy decisions the composite scorer emits — see
-# ARCHITECTURE.md "Risk / sanity gate".
+# Solana mid-cap alt-coin risk config.
+# Mid-caps carry real liquidity and don't gap like fresh memecoins, so we raise
+# the floors back up: screen out illiquid pumps, reject stale/bad price gaps, and
+# trade less often (the meme profile's hair-trigger overtrading bled money in
+# backtest — many tiny-move BUYs that immediately reversed).
+#
+# Profile history:
+#   meme:    liquidity=10000  cooldown=5   quota=50  gap=25%
+#   mid-cap: liquidity=100000 cooldown=15  quota=15  gap=12%   (this file)
+#   default: liquidity=50000  cooldown=15  quota=20  gap=10%
 
-min_liquidity_usd:                50000      # below this → force HOLD (wash-trade / pump targets)
-cooldown_minutes:                 15         # suppress same-direction non-HOLD within this window
-max_daily_decisions_per_ticker:   20         # per ticker, per UTC day
-max_price_gap_pct:                10.0       # latest vs prior snapshot >this% in <60s → bad data → HOLD
+min_liquidity_usd:                100000      # $100k — mid-caps clear this easily; junk doesn't
+cooldown_minutes:                 15          # fewer, higher-conviction signals
+max_daily_decisions_per_ticker:   15          # cap churn per ticker per UTC day
+max_price_gap_pct:                12.0        # a >12% gap on a mid-cap = stale/bad print, skip it
+max_market_staleness_seconds:     300
+
+# Multi-signal quality gate — requires at least N signal components
+# (sentiment, velocity, price momentum) to be "active" (|value| > threshold)
+# before firing a non-HOLD decision. Prevents single-signal trading
+# (e.g. pure price-chasing without social confirmation).
+signal_quality_min_signals:       2           # 1=disabled, 2=default, 3=strictest
+signal_quality_active_threshold:  0.2         # |signal| must exceed this to count

@@ -20,9 +20,13 @@ then run this, then watch the logs.
 
 import asyncio
 import json
+import os
 from datetime import datetime, timezone
 
 import redis.asyncio as redis
+from dotenv import load_dotenv
+
+load_dotenv()
 
 NOW = datetime.now(timezone.utc).isoformat()
 
@@ -72,7 +76,11 @@ BONK_SHILL_BODY = "BONK to the moon 🚀 buy now, guaranteed 100x, best play of 
 
 
 async def main():
-    c = redis.Redis(host="localhost", port=6379)
+    c = redis.Redis(
+        host=os.getenv("REDIS_HOST", "localhost"),
+        port=int(os.getenv("REDIS_PORT", "6379")),
+        password=os.getenv("REDIS_PASSWORD") or None,
+    )
 
     for post_id, source, body, cred in JUP_POSTS:
         await c.xadd("social:raw", {"data": json.dumps(social(post_id, source, body, "JUP", cred))})

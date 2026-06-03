@@ -46,9 +46,11 @@ _PRICE_GAP_WINDOW_SECONDS = 60.0
 # All checks the gate runs, in evaluation order. Surfaced on every
 # decision's `risk_gate.checks_run` regardless of outcome.
 CHECKS_RUN = [
+    "signal_quality",
     "liquidity_floor",
     "manipulation_flag",
     "price_gap",
+    "market_freshness",
     "cooldown",
     "daily_quota",
 ]
@@ -71,21 +73,32 @@ class RiskSanityGate:
         action: Action,
         state: dict,
         now_ms: int | None = None,
+        components=None,
     ) -> "GateResult":
         now_ms = now_ms if now_ms is not None else _now_ms()
         checks_failed: list[str] = []
 
-        # Price-gap is a data-quality signal: detect (and WARN-log) it
-        # regardless of the action so bad market data is always visible.
+        # Data-quality signals: detect (and WARN-log) regardless of action so
+        # bad/stale market data is always visible on the logs.
         price_gap_bad = await self._price_gap_bad(ticker, now_ms)
+        market_stale = self._market_stale(ticker, state, now_ms)
 
         if action != Action.HOLD:
+            # Multi-signal quality gate — first line of defense. Requires at
+            # least signal_quality_min_signals components (sentiment, velocity,
+            # price momentum) to exceed the active threshold. Prevents
+            # single-signal trades (e.g. pure price-chasing without social
+            # confirmation).
+            if not self._signals_confirmed(components):
+                checks_failed.append("signal_quality_insufficient")
             if _f(state, "liquidity_usd") < self.config.min_liquidity_usd:
                 checks_failed.append("liquidity_below_floor")
             if _truthy(state.get("manipulation_flag")):
                 checks_failed.append("manipulation_flagged")
             if price_gap_bad:
                 checks_failed.append("price_gap_exceeded")
+            if market_stale:
+                checks_failed.append("market_data_stale")
             if self._cooldown_active(action, state, now_ms):
                 checks_failed.append("cooldown_active")
             # Quota is only checked/consumed when the decision would
@@ -128,6 +141,22 @@ class RiskSanityGate:
 
     # ----- individual checks -----
 
+    def _signals_confirmed(self, components) -> bool:
+        """True when at least signal_quality_min_signals components exceed
+        the active threshold. Always returns True when components is None
+        (backward compatibility — backtest can omit components)."""
+        if components is None:
+            return True
+        threshold = self.config.signal_quality_active_threshold
+        active = 0
+        if abs(components.sentiment_signal) > threshold:
+            active += 1
+        if abs(components.velocity_signal) > threshold:
+            active += 1
+        if abs(components.price_momentum_signal) > threshold:
+            active += 1
+        return active >= self.config.signal_quality_min_signals
+
     async def _price_gap_bad(self, ticker: str, now_ms: int) -> bool:
         gap = await self.store.compute_price_gap(ticker, now_ms)
         if gap is None:
@@ -143,6 +172,33 @@ class RiskSanityGate:
                     "gap_pct": round(gap_pct, 4),
                     "dt_seconds": round(dt_seconds, 3),
                     "max_price_gap_pct": self.config.max_price_gap_pct,
+                },
+            )
+            return True
+        return False
+
+    def _market_stale(self, ticker: str, state: dict, now_ms: int) -> bool:
+        """True when the latest market snapshot is older than the configured
+        staleness ceiling. A missing timestamp is *not* treated as stale here —
+        the no-data case is already covered by the liquidity floor, so we only
+        guard against a feed that was flowing and went quiet."""
+        max_stale = self.config.max_market_staleness_seconds
+        if max_stale is None or max_stale <= 0:
+            return False
+        updated_at = state.get("market_updated_at")
+        if not updated_at:
+            return False
+        updated_ms = _iso_to_ms(updated_at)
+        if updated_ms is None:
+            return False
+        age_seconds = (now_ms - updated_ms) / 1000.0
+        if age_seconds > max_stale:
+            logger.warning(
+                "market data stale — suspect upstream feed stopped",
+                extra={
+                    "ticker": ticker,
+                    "age_seconds": round(age_seconds, 1),
+                    "max_market_staleness_seconds": max_stale,
                 },
             )
             return True
@@ -184,7 +240,7 @@ class RiskSanityGate:
         manipulation_reasons: str | None = None,
     ) -> None:
         for reason in reasons:
-            await self.redis.incr(f"engine:gate:blocked:{reason}")
+            await self.redis.incr(f"{self.store.BLOCKED_PREFIX}:{reason}")
         extra = {
             "ticker": ticker,
             "original_action": original.value,
@@ -199,12 +255,11 @@ class RiskSanityGate:
 
     # ----- helpers -----
 
-    @staticmethod
-    def _quota_key(ticker: str, now_ms: int) -> str:
+    def _quota_key(self, ticker: str, now_ms: int) -> str:
         day = datetime.fromtimestamp(now_ms / 1000, tz=timezone.utc).strftime(
             "%Y-%m-%d"
         )
-        return f"engine:quota:{ticker}:{day}"
+        return f"{self.store.QUOTA_PREFIX}:{ticker}:{day}"
 
 
 class GateResult:
@@ -265,6 +320,22 @@ def _to_int(value) -> int:
         return int(value)
     except (TypeError, ValueError):
         return 0
+
+
+def _iso_to_ms(value) -> int | None:
+    """Parse an ISO-8601 timestamp (as stored by the state store) to epoch ms.
+    Returns None if it can't be parsed."""
+    if isinstance(value, (bytes, bytearray)):
+        value = value.decode("utf-8")
+    if not isinstance(value, str):
+        return None
+    try:
+        dt = datetime.fromisoformat(value)
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return int(dt.timestamp() * 1000)
 
 
 def _now_ms() -> int:

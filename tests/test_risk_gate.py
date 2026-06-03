@@ -192,6 +192,48 @@ async def test_price_gap_small_passes(redis_client):
     assert res.action == Action.BUY
 
 
+# ----- market freshness (stale-feed guard) -----
+
+
+def _iso_at(ms: int) -> str:
+    return datetime.fromtimestamp(ms / 1000, tz=timezone.utc).isoformat()
+
+
+@pytest.mark.asyncio
+async def test_stale_market_data_forces_hold(redis_client):
+    gate, _ = _gate(redis_client)  # default 300s ceiling
+    state = {"liquidity_usd": "100000", "market_updated_at": _iso_at(NOW_MS - 600_000)}
+    res = await gate.evaluate("JUP", Action.BUY, state, now_ms=NOW_MS)
+    assert res.action == Action.HOLD
+    assert "market_data_stale" in res.risk_gate.checks_failed
+
+
+@pytest.mark.asyncio
+async def test_fresh_market_data_passes(redis_client):
+    gate, _ = _gate(redis_client)
+    state = {"liquidity_usd": "100000", "market_updated_at": _iso_at(NOW_MS - 30_000)}
+    res = await gate.evaluate("JUP", Action.BUY, state, now_ms=NOW_MS)
+    assert res.action == Action.BUY
+    assert "market_data_stale" not in res.risk_gate.checks_failed
+
+
+@pytest.mark.asyncio
+async def test_missing_timestamp_not_treated_as_stale(redis_client):
+    # No market_updated_at → freshness can't be assessed; liquidity floor
+    # owns the no-data case, so this check must not fire on its own.
+    gate, _ = _gate(redis_client)
+    res = await gate.evaluate("JUP", Action.BUY, {"liquidity_usd": "100000"}, now_ms=NOW_MS)
+    assert "market_data_stale" not in res.risk_gate.checks_failed
+
+
+@pytest.mark.asyncio
+async def test_staleness_check_disabled_when_zero(redis_client):
+    gate, _ = _gate(redis_client, max_market_staleness_seconds=0)
+    state = {"liquidity_usd": "100000", "market_updated_at": _iso_at(NOW_MS - 10_000_000)}
+    res = await gate.evaluate("JUP", Action.BUY, state, now_ms=NOW_MS)
+    assert res.action == Action.BUY
+
+
 # ----- manipulation flag -----
 
 
@@ -272,3 +314,104 @@ async def test_duplicate_consecutive_hold_is_suppressed(redis_client):
     state = {"liquidity_usd": "100000", "last_decision": "HOLD"}
     res = await gate.evaluate("JUP", Action.HOLD, state, now_ms=NOW_MS)
     assert res.publish is False
+
+
+# ----- signal quality gate (multi-signal confirmation) -----
+
+from src.models.decision import ScoreComponents
+
+
+def _comp(*, sentiment=0.0, velocity=0.0, momentum=0.0):
+    return ScoreComponents(
+        sentiment_signal=sentiment,
+        velocity_signal=velocity,
+        price_momentum_signal=momentum,
+    )
+
+
+@pytest.mark.asyncio
+async def test_signal_quality_two_active_passes(redis_client):
+    """Sentiment + price momentum both active → passes with default min=2."""
+    gate, _ = _gate(redis_client)
+    components = _comp(sentiment=0.5, velocity=0.05, momentum=0.8)
+    state = {"liquidity_usd": "100000"}
+    res = await gate.evaluate("JUP", Action.BUY, state, now_ms=NOW_MS, components=components)
+    assert res.action == Action.BUY
+    assert "signal_quality_insufficient" not in res.risk_gate.checks_failed
+
+
+@pytest.mark.asyncio
+async def test_signal_quality_one_active_blocked(redis_client):
+    """Only price momentum active → blocked (need 2 signals by default)."""
+    gate, _ = _gate(redis_client)
+    components = _comp(sentiment=0.05, velocity=0.05, momentum=0.8)
+    state = {"liquidity_usd": "100000"}
+    res = await gate.evaluate("JUP", Action.BUY, state, now_ms=NOW_MS, components=components)
+    assert res.action == Action.HOLD
+    assert "signal_quality_insufficient" in res.risk_gate.checks_failed
+
+
+@pytest.mark.asyncio
+async def test_signal_quality_all_three_active_passes(redis_client):
+    """All three signals active → passes."""
+    gate, _ = _gate(redis_client)
+    components = _comp(sentiment=0.5, velocity=0.5, momentum=0.8)
+    state = {"liquidity_usd": "100000"}
+    res = await gate.evaluate("JUP", Action.SELL, state, now_ms=NOW_MS, components=components)
+    assert res.action == Action.SELL
+    assert "signal_quality_insufficient" not in res.risk_gate.checks_failed
+
+
+@pytest.mark.asyncio
+async def test_signal_quality_none_active_blocked(redis_client):
+    """No signals active → blocked."""
+    gate, _ = _gate(redis_client)
+    components = _comp(sentiment=0.05, velocity=0.05, momentum=0.05)
+    state = {"liquidity_usd": "100000"}
+    res = await gate.evaluate("JUP", Action.BUY, state, now_ms=NOW_MS, components=components)
+    assert res.action == Action.HOLD
+    assert "signal_quality_insufficient" in res.risk_gate.checks_failed
+
+
+@pytest.mark.asyncio
+async def test_signal_quality_hold_passthrough(redis_client):
+    """Signal quality check does not apply to HOLD decisions."""
+    gate, _ = _gate(redis_client)
+    components = _comp(sentiment=0.05, velocity=0.05, momentum=0.05)
+    state = {"liquidity_usd": "100000"}
+    res = await gate.evaluate("JUP", Action.HOLD, state, now_ms=NOW_MS, components=components)
+    assert res.action == Action.HOLD
+    assert res.risk_gate.passed is True
+    assert "signal_quality_insufficient" not in res.risk_gate.checks_failed
+
+
+@pytest.mark.asyncio
+async def test_signal_quality_components_none_passes(redis_client):
+    """Backward compat: None components skips the check."""
+    gate, _ = _gate(redis_client)
+    state = {"liquidity_usd": "100000"}
+    res = await gate.evaluate("JUP", Action.BUY, state, now_ms=NOW_MS, components=None)
+    assert res.action == Action.BUY
+    assert "signal_quality_insufficient" not in res.risk_gate.checks_failed
+
+
+@pytest.mark.asyncio
+async def test_signal_quality_min_signals_one_disables(redis_client):
+    """min_signals=1 means any single active signal passes."""
+    gate, _ = _gate(redis_client, signal_quality_min_signals=1)
+    components = _comp(sentiment=0.05, velocity=0.05, momentum=0.8)
+    state = {"liquidity_usd": "100000"}
+    res = await gate.evaluate("JUP", Action.BUY, state, now_ms=NOW_MS, components=components)
+    assert res.action == Action.BUY
+    assert "signal_quality_insufficient" not in res.risk_gate.checks_failed
+
+
+@pytest.mark.asyncio
+async def test_signal_quality_min_signals_three_strict(redis_client):
+    """min_signals=3 requires all three signals active."""
+    gate, _ = _gate(redis_client, signal_quality_min_signals=3)
+    components = _comp(sentiment=0.5, velocity=0.5, momentum=0.05)
+    state = {"liquidity_usd": "100000"}
+    res = await gate.evaluate("JUP", Action.BUY, state, now_ms=NOW_MS, components=components)
+    assert res.action == Action.HOLD
+    assert "signal_quality_insufficient" in res.risk_gate.checks_failed

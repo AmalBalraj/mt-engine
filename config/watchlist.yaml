@@ -1,203 +1,1147 @@
 tokens:
-  BTC:
-    name: Bitcoin
-    aliases: ["bitcoin", "btc", "xbt", "sats"]
-    ambiguous: false
-    coingecko_id: bitcoin
-
-  ETH:
-    name: Ethereum
-    aliases: ["ethereum", "eth", "ether"]
-    ambiguous: false
-    coingecko_id: ethereum
-
   SOL:
     name: Solana
-    aliases: ["solana", "sol"]
+    aliases:
+    - sol
+    - solana
     ambiguous: true
-    context_keywords: ["solana", "phantom", "raydium", "jupiter", "spl"]
     coingecko_id: solana
-    mint_address: "So11111111111111111111111111111111111111112"
-
-  BNB:
-    name: BNB
-    aliases: ["bnb", "binance coin", "binance"]
-    ambiguous: false
-    coingecko_id: binancecoin
-
-  XRP:
-    name: XRP
-    aliases: ["xrp", "ripple"]
-    ambiguous: false
-    coingecko_id: ripple
-
-  ADA:
-    name: Cardano
-    aliases: ["cardano", "ada"]
-    ambiguous: false
-    coingecko_id: cardano
-
-  AVAX:
-    name: Avalanche
-    aliases: ["avalanche", "avax"]
-    ambiguous: false
-    coingecko_id: avalanche-2
-
-  DOGE:
-    name: Dogecoin
-    aliases: ["dogecoin", "doge"]
-    ambiguous: false
-    coingecko_id: dogecoin
-
-  DOT:
-    name: Polkadot
-    aliases: ["polkadot", "dot"]
+    mint_address: So11111111111111111111111111111111111111112
+    market_cap_usd: 47842856668
+    context_keywords:
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  PUMP:
+    name: Pump.fun
+    aliases:
+    - pump
+    - pump.fun
     ambiguous: true
-    context_keywords: ["polkadot", "parachain", "kusama", "substrate", "polka"]
-    coingecko_id: polkadot
-
-  MATIC:
-    name: Polygon
-    aliases: ["polygon", "matic"]
-    ambiguous: false
-    coingecko_id: matic-network
-
-  LINK:
-    name: Chainlink
-    aliases: ["chainlink", "link"]
-    ambiguous: true
-    context_keywords: ["chainlink", "oracle", "data feed", "ccip", "smart contract"]
-    coingecko_id: chainlink
-
-  UNI:
-    name: Uniswap
-    aliases: ["uniswap", "uni"]
-    ambiguous: false
-    coingecko_id: uniswap
-
-  LTC:
-    name: Litecoin
-    aliases: ["litecoin", "ltc"]
-    ambiguous: false
-    coingecko_id: litecoin
-
-  ATOM:
-    name: Cosmos
-    aliases: ["cosmos", "atom"]
-    ambiguous: true
-    context_keywords: ["cosmos", "ibc", "tendermint", "hub", "blockchain"]
-    coingecko_id: cosmos
-
-  NEAR:
-    name: NEAR Protocol
-    aliases: ["near protocol"]
-    ambiguous: true
-    context_keywords: ["protocol", "aurora", "sharding", "blockchain"]
-    coingecko_id: near
-
-  ONE:
-    name: Harmony
-    aliases: ["harmony one", "harmony"]
-    ambiguous: true
-    context_keywords: ["harmony one", "harmony bridge", "harmony shard", "harmony defi"]
-    coingecko_id: harmony
-
-  FTM:
-    name: Fantom
-    aliases: ["fantom", "ftm"]
-    ambiguous: false
-    coingecko_id: fantom
-
-  ALGO:
-    name: Algorand
-    aliases: ["algorand", "algo"]
-    ambiguous: false
-    coingecko_id: algorand
-
-  SAND:
-    name: The Sandbox
-    aliases: ["sandbox", "sand"]
-    ambiguous: true
-    context_keywords: ["sandbox token", "sandbox metaverse", "virtual land", "sand token"]
-    coingecko_id: the-sandbox
-
-  MANA:
-    name: Decentraland
-    aliases: ["decentraland", "mana"]
-    ambiguous: true
-    context_keywords: ["decentraland", "mana token", "virtual land", "metaverse"]
-    coingecko_id: decentraland
-
+    coingecko_id: pump-fun
+    mint_address: pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn
+    market_cap_usd: 627856623
+    context_keywords:
+    - jupiter
+    - pump.fun
+    - raydium
+    - solana
+    - spl
   JUP:
     name: Jupiter
-    aliases: ["jupiter", "jup"]
-    ambiguous: true
-    context_keywords: ["jupiter exchange", "jupiter aggregator", "jup token", "dex", "swap", "solana"]
+    aliases:
+    - jup
+    - jupiter
+    ambiguous: false
     coingecko_id: jupiter-exchange-solana
-    mint_address: "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
-
-  JTO:
-    name: Jito
-    aliases: ["jito", "jto"]
+    mint_address: JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN
+    market_cap_usd: 615572446
+  PENGU:
+    name: Pudgy Penguins
+    aliases:
+    - pengu
+    - pudgy penguins
     ambiguous: false
-    coingecko_id: jito-governance-token
-    mint_address: "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
-
-  PYTH:
-    name: Pyth Network
-    aliases: ["pyth network", "pyth"]
-    ambiguous: false
-    coingecko_id: pyth-network
-    mint_address: "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3"
-
-  DRIFT:
-    name: Drift Protocol
-    aliases: ["drift protocol", "drift"]
-    ambiguous: true
-    context_keywords: ["drift protocol", "drift perp", "drift dex", "perpetual", "solana perp"]
-    coingecko_id: drift-protocol
-    mint_address: "DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7"
-
-  TNSR:
-    name: Tensor
-    aliases: ["tensor", "tnsr"]
-    ambiguous: false
-    coingecko_id: tensor
-    mint_address: "TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6"
-
+    coingecko_id: pudgy-penguins
+    mint_address: 2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv
+    market_cap_usd: 505993880
   BONK:
     name: Bonk
-    aliases: ["bonk"]
+    aliases:
+    - bonk
     ambiguous: false
     coingecko_id: bonk
-    mint_address: "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
-
+    mint_address: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+    market_cap_usd: 481746807
+  TRUMP:
+    name: Official Trump
+    aliases:
+    - official trump
+    - trump
+    ambiguous: true
+    coingecko_id: official-trump
+    mint_address: 6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN
+    market_cap_usd: 474371680
+    context_keywords:
+    - jupiter
+    - official trump
+    - raydium
+    - solana
+    - spl
+  PRIME:
+    name: PRIME
+    aliases:
+    - prime
+    ambiguous: true
+    coingecko_id: hastra-prime
+    mint_address: 3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7
+    market_cap_usd: 389958220
+    context_keywords:
+    - jupiter
+    - prime
+    - raydium
+    - solana
+    - spl
+  9BIT:
+    name: The9bit
+    aliases:
+    - 9bit
+    - the9bit
+    ambiguous: false
+    coingecko_id: the9bit
+    mint_address: HmMubgKx91Tpq3jmfcKQwsv5HrErqnCTTRJMB6afFR2u
+    market_cap_usd: 353670169
+  PYTH:
+    name: Pyth Network
+    aliases:
+    - pyth
+    - pyth network
+    ambiguous: false
+    coingecko_id: pyth-network
+    mint_address: HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3
+    market_cap_usd: 328683713
+  2Z:
+    name: DoubleZero
+    aliases:
+    - 2z
+    - doublezero
+    ambiguous: true
+    coingecko_id: doublezero
+    mint_address: J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd
+    market_cap_usd: 322131005
+    context_keywords:
+    - doublezero
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  GRASS:
+    name: Grass
+    aliases:
+    - grass
+    ambiguous: true
+    coingecko_id: grass
+    mint_address: Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs
+    market_cap_usd: 306621420
+    context_keywords:
+    - grass
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  ZBCN:
+    name: Zebec Network
+    aliases:
+    - zbcn
+    - zebec network
+    ambiguous: false
+    coingecko_id: zebec-network
+    mint_address: ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU
+    market_cap_usd: 301037504
+  JTO:
+    name: Jito
+    aliases:
+    - jito
+    - jto
+    ambiguous: false
+    coingecko_id: jito-governance-token
+    mint_address: jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL
+    market_cap_usd: 252654856
+  RAY:
+    name: Raydium
+    aliases:
+    - ray
+    - raydium
+    ambiguous: true
+    coingecko_id: raydium
+    mint_address: 4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R
+    market_cap_usd: 193201210
+    context_keywords:
+    - jupiter
+    - raydium
+    - solana
+    - spl
   WIF:
     name: dogwifhat
-    aliases: ["dogwifhat", "wif"]
+    aliases:
+    - dogwifhat
+    - wif
     ambiguous: false
-    coingecko_id: dogwifhat
-    mint_address: "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
-
+    coingecko_id: dogwifcoin
+    mint_address: EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm
+    market_cap_usd: 191587951
+  ONYC:
+    name: OnRe Tokenized Reinsurance
+    aliases:
+    - onre tokenized reinsurance
+    - onyc
+    ambiguous: false
+    coingecko_id: onyc
+    mint_address: 5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5
+    market_cap_usd: 189873621
+  FARTCOIN:
+    name: Fartcoin
+    aliases:
+    - fartcoin
+    ambiguous: false
+    coingecko_id: fartcoin
+    mint_address: 9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump
+    market_cap_usd: 160834706
+  HNT:
+    name: Helium
+    aliases:
+    - helium
+    - hnt
+    ambiguous: false
+    coingecko_id: helium
+    mint_address: hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux
+    market_cap_usd: 132880838
+  SKR:
+    name: Seeker
+    aliases:
+    - seeker
+    - skr
+    ambiguous: false
+    coingecko_id: seeker
+    mint_address: SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3
+    market_cap_usd: 88715355
+  KMNO:
+    name: Kamino
+    aliases:
+    - kamino
+    - kmno
+    ambiguous: false
+    coingecko_id: kamino
+    mint_address: KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS
+    market_cap_usd: 88300216
+  MELANIA:
+    name: Melania Meme
+    aliases:
+    - melania
+    - melania meme
+    ambiguous: false
+    coingecko_id: melania-meme
+    mint_address: FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P
+    market_cap_usd: 88198172
+  PRESPAX:
+    name: SpaceX (Republic Pre-IPO)
+    aliases:
+    - prespax
+    - spacex (republic pre-ipo)
+    ambiguous: false
+    coingecko_id: spacex-republic-pre-ipo
+    mint_address: 4HtfQVWujUfTmZJbtDjSjdJPmqYyri4BpnipjqsD9HLS
+    market_cap_usd: 84722893
+  TROLL:
+    name: TROLL
+    aliases:
+    - troll
+    ambiguous: true
+    coingecko_id: troll-2
+    mint_address: 5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2
+    market_cap_usd: 83943800
+    context_keywords:
+    - jupiter
+    - raydium
+    - solana
+    - spl
+    - troll
+  BC:
+    name: BCGame Coin
+    aliases:
+    - bc
+    - bcgame coin
+    ambiguous: true
+    coingecko_id: bc-token
+    mint_address: BCNT4t3rv5Hva8RnUtJUJLnxzeFAabcYp8CghC1SmWin
+    market_cap_usd: 82457199
+    context_keywords:
+    - bcgame coin
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  WOULD:
+    name: would
+    aliases:
+    - would
+    ambiguous: true
+    coingecko_id: would
+    mint_address: J1Wpmugrooj1yMyQKrdZ2vwRXG5rhfx3vTnYE39gpump
+    market_cap_usd: 80862273
+    context_keywords:
+    - jupiter
+    - raydium
+    - solana
+    - spl
+    - would
+  ARC:
+    name: AI Rig Complex
+    aliases:
+    - ai rig complex
+    - arc
+    ambiguous: true
+    coingecko_id: ai-rig-complex
+    mint_address: 61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump
+    market_cap_usd: 80234201
+    context_keywords:
+    - ai rig complex
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  ORCA:
+    name: Orca
+    aliases:
+    - orca
+    ambiguous: false
+    coingecko_id: orca
+    mint_address: orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE
+    market_cap_usd: 77216755
+  DBR:
+    name: deBridge
+    aliases:
+    - dbr
+    - debridge
+    ambiguous: false
+    coingecko_id: debridge
+    mint_address: DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5
+    market_cap_usd: 75871034
+  USELESS:
+    name: Useless Coin
+    aliases:
+    - useless
+    - useless coin
+    ambiguous: true
+    coingecko_id: useless-3
+    mint_address: Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk
+    market_cap_usd: 72569073
+    context_keywords:
+    - jupiter
+    - raydium
+    - solana
+    - spl
+    - useless coin
+  W:
+    name: Wormhole
+    aliases:
+    - w
+    - wormhole
+    ambiguous: true
+    coingecko_id: wormhole
+    mint_address: 85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ
+    market_cap_usd: 70080278
+    context_keywords:
+    - jupiter
+    - raydium
+    - solana
+    - spl
+    - wormhole
+  BAN:
+    name: Comedian
+    aliases:
+    - ban
+    - comedian
+    ambiguous: true
+    coingecko_id: comedian
+    mint_address: 9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump
+    market_cap_usd: 67042050
+    context_keywords:
+    - comedian
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  MET:
+    name: Meteora
+    aliases:
+    - met
+    - meteora
+    ambiguous: true
+    coingecko_id: meteora
+    mint_address: METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL
+    market_cap_usd: 66981155
+    context_keywords:
+    - jupiter
+    - meteora
+    - raydium
+    - solana
+    - spl
+  SWOP:
+    name: Swop
+    aliases:
+    - swop
+    ambiguous: true
+    coingecko_id: swop-2
+    mint_address: GAehkgN1ZDNvavX81FmzCcwRnzekKMkSyUNq8WkMsjX1
+    market_cap_usd: 61958322
+    context_keywords:
+    - jupiter
+    - raydium
+    - solana
+    - spl
+    - swop
+  ALCH:
+    name: Alchemist AI
+    aliases:
+    - alch
+    - alchemist ai
+    ambiguous: false
+    coingecko_id: alchemist-ai
+    mint_address: HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump
+    market_cap_usd: 60191912
+  IO:
+    name: io.net
+    aliases:
+    - io
+    - io.net
+    ambiguous: true
+    coingecko_id: io
+    mint_address: BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K
+    market_cap_usd: 60156055
+    context_keywords:
+    - io.net
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  JELLYJELLY:
+    name: Jelly-My-Jelly
+    aliases:
+    - jelly-my-jelly
+    - jellyjelly
+    ambiguous: false
+    coingecko_id: jelly-my-jelly
+    mint_address: FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump
+    market_cap_usd: 57171680
+  CRCLX:
+    name: Circle xStock
+    aliases:
+    - circle xstock
+    - crclx
+    ambiguous: false
+    coingecko_id: circle-xstock
+    mint_address: XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1
+    market_cap_usd: 56794402
+  PNUT:
+    name: Peanut the Squirrel
+    aliases:
+    - peanut the squirrel
+    - pnut
+    ambiguous: false
+    coingecko_id: peanut-the-squirrel
+    mint_address: 2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump
+    market_cap_usd: 52813614
+  ORE:
+    name: ORE
+    aliases:
+    - ore
+    ambiguous: true
+    coingecko_id: ore
+    mint_address: oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp
+    market_cap_usd: 52649301
+    context_keywords:
+    - jupiter
+    - ore
+    - raydium
+    - solana
+    - spl
   POPCAT:
     name: Popcat
-    aliases: ["popcat"]
+    aliases:
+    - popcat
     ambiguous: false
     coingecko_id: popcat
-    mint_address: "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr"
-
+    mint_address: 7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr
+    market_cap_usd: 51705666
+  MOODENG:
+    name: Moo Deng
+    aliases:
+    - moo deng
+    - moodeng
+    ambiguous: false
+    coingecko_id: moo-deng
+    mint_address: ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY
+    market_cap_usd: 50253253
+  SLX:
+    name: Solstice
+    aliases:
+    - slx
+    - solstice
+    ambiguous: false
+    coingecko_id: solstice
+    mint_address: SLXdx4BUt2v9uJQNzWqSfzTJ9UKLUDsvxHFMEEdrfgq
+    market_cap_usd: 50152796
+  UNT:
+    name: UnityWallet Token
+    aliases:
+    - unitywallet token
+    - unt
+    ambiguous: false
+    coingecko_id: unitywallet-token
+    mint_address: UNTyTuyNPhLufn4K4SMsW6BxbvfYEMgQ4qUT9orPapp
+    market_cap_usd: 48439044
+  ME:
+    name: Magic Eden
+    aliases:
+    - magic eden
+    - me
+    ambiguous: true
+    coingecko_id: magic-eden
+    mint_address: MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u
+    market_cap_usd: 47907186
+    context_keywords:
+    - jupiter
+    - magic eden
+    - raydium
+    - solana
+    - spl
+  CARDS:
+    name: Collector Crypt
+    aliases:
+    - cards
+    - collector crypt
+    ambiguous: true
+    coingecko_id: collector-crypt
+    mint_address: CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp
+    market_cap_usd: 45277747
+    context_keywords:
+    - collector crypt
+    - jupiter
+    - raydium
+    - solana
+    - spl
   MEW:
     name: cat in a dogs world
-    aliases: ["mew", "cat in a dogs world"]
+    aliases:
+    - cat in a dogs world
+    - mew
     ambiguous: true
-    context_keywords: ["cat in a dogs world", "mew token", "mew solana", "solana memecoin"]
     coingecko_id: cat-in-a-dogs-world
-    mint_address: "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5"
-
-  BOME:
-    name: Book of Meme
-    aliases: ["book of meme", "bome"]
+    mint_address: MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5
+    market_cap_usd: 44996810
+    context_keywords:
+    - cat in a dogs world
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  GOHOME:
+    name: GOHOME
+    aliases:
+    - gohome
+    ambiguous: false
+    coingecko_id: gohome
+    mint_address: 2Wu1g2ft7qZHfTpfzP3wLdfPeV1is4EwQ3CXBfRYAciD
+    market_cap_usd: 44294992
+  YZY:
+    name: YZY
+    aliases:
+    - yzy
+    ambiguous: false
+    coingecko_id: yzy
+    mint_address: DrZ26cKJDksVRWib3DVVsjo9eeXccc7hKhDJviiYEEZY
+    market_cap_usd: 39384559
+  TDCCP:
+    name: TDCCP
+    aliases:
+    - tdccp
+    ambiguous: false
+    coingecko_id: tdccp
+    mint_address: Hg8bKz4mvs8KNj9zew1cEF9tDw1x2GViB4RFZjVEmfrD
+    market_cap_usd: 38139689
+  NOS:
+    name: Nosana
+    aliases:
+    - nos
+    - nosana
     ambiguous: true
-    context_keywords: ["book of meme", "bome solana", "bome token", "solana memecoin"]
+    coingecko_id: nosana
+    mint_address: nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7
+    market_cap_usd: 38100452
+    context_keywords:
+    - jupiter
+    - nosana
+    - raydium
+    - solana
+    - spl
+  NEET:
+    name: Not in Employment, Education, or Training
+    aliases:
+    - neet
+    - not in employment, education, or training
+    ambiguous: true
+    coingecko_id: neet
+    mint_address: Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump
+    market_cap_usd: 37941013
+    context_keywords:
+    - jupiter
+    - not in employment, education, or training
+    - raydium
+    - solana
+    - spl
+  PRL:
+    name: Perle
+    aliases:
+    - perle
+    - prl
+    ambiguous: false
+    coingecko_id: perle
+    mint_address: PERLEQKUNUp1dgFZ8EvyXHdN9d6ZQqfGxALDvfs6pDs
+    market_cap_usd: 35696733
+  PYTHIA:
+    name: PYTHIA
+    aliases:
+    - pythia
+    ambiguous: false
+    coingecko_id: pythia
+    mint_address: CreiuhfwdWCN5mJbMJtA9bBpYQrQF2tCBuZwSPWfpump
+    market_cap_usd: 35285377
+  BOME:
+    name: BOOK OF MEME
+    aliases:
+    - bome
+    - book of meme
+    ambiguous: false
     coingecko_id: book-of-meme
-    mint_address: "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82"
+    mint_address: ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82
+    market_cap_usd: 34963614
+  CWU:
+    name: CommonWealth
+    aliases:
+    - commonwealth
+    - cwu
+    ambiguous: false
+    coingecko_id: commonwealth-2
+    mint_address: CmVUoJUt7hMGc9ze7s8zYdnA7enMfCAFdQCggxcbACWU
+    market_cap_usd: 34789046
+  MNGO:
+    name: Mango
+    aliases:
+    - mango
+    - mngo
+    ambiguous: false
+    coingecko_id: mango-markets
+    mint_address: MangoCzJ36AjZyKwVj3VnYU4GTonjfVEnJmvvWaxLac
+    market_cap_usd: 34522360
+  SOS:
+    name: Strategic Oil Supply
+    aliases:
+    - sos
+    - strategic oil supply
+    ambiguous: true
+    coingecko_id: strategic-oil-supply-2
+    mint_address: DpxKNEi3XVeRByaGqYKvz2w6E2PhPgBAqdayLcQEpump
+    market_cap_usd: 33990743
+    context_keywords:
+    - jupiter
+    - raydium
+    - solana
+    - spl
+    - strategic oil supply
+  AINTI:
+    name: AIntivirus
+    aliases:
+    - ainti
+    - aintivirus
+    ambiguous: false
+    coingecko_id: aintivirus
+    mint_address: EiVMQrvdDYK77eK6N6cyh5sGBe5Y1MQWVA7YaURVpump
+    market_cap_usd: 33723825
+  ROSA:
+    name: Rosa Inu
+    aliases:
+    - rosa
+    - rosa inu
+    ambiguous: true
+    coingecko_id: rosa-inu
+    mint_address: 6FDJbSkiySbetXaELZYaL9im8mAyCkMfHB7rtDt9p3qp
+    market_cap_usd: 33521024
+    context_keywords:
+    - jupiter
+    - raydium
+    - rosa inu
+    - solana
+    - spl
+  ANA:
+    name: Nirvana ANA
+    aliases:
+    - ana
+    - nirvana ana
+    ambiguous: true
+    coingecko_id: nirvana-ana-2
+    mint_address: 5DkzT65YJvCsZcot9L6qwkJnsBCPmKHjJz3QU7t7QeRW
+    market_cap_usd: 32700108
+    context_keywords:
+    - jupiter
+    - nirvana ana
+    - raydium
+    - solana
+    - spl
+  GMT:
+    name: GMT
+    aliases:
+    - gmt
+    ambiguous: true
+    coingecko_id: stepn
+    mint_address: 7i5KKsX2weiTkry7jA4ZwSuXGhs5eJBEjY8vVxR4pfRx
+    market_cap_usd: 31745794
+    context_keywords:
+    - gmt
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  PRIZE:
+    name: Prize Protocol
+    aliases:
+    - prize
+    - prize protocol
+    ambiguous: true
+    coingecko_id: prize-protocol
+    mint_address: 9DPToU6fkfE49vM7LqjjtK6BFfKKuAVrQDaKAnwXSDy9
+    market_cap_usd: 31716460
+    context_keywords:
+    - jupiter
+    - prize protocol
+    - raydium
+    - solana
+    - spl
+  GIGA:
+    name: Gigachad
+    aliases:
+    - giga
+    - gigachad
+    ambiguous: false
+    coingecko_id: gigachad-2
+    mint_address: 63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9
+    market_cap_usd: 31029140
+  FROG:
+    name: just a frog
+    aliases:
+    - frog
+    - just a frog
+    ambiguous: true
+    coingecko_id: just-a-frog
+    mint_address: FWGWrsrvgcz1w6LjSSnuHB5y6KyWXhUKjLWhvDSJ48hE
+    market_cap_usd: 30585005
+    context_keywords:
+    - jupiter
+    - just a frog
+    - raydium
+    - solana
+    - spl
+  BIRB:
+    name: Moonbirds
+    aliases:
+    - birb
+    - moonbirds
+    ambiguous: false
+    coingecko_id: moonbirds
+    mint_address: G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG
+    market_cap_usd: 28259199
+  PREOPAI:
+    name: OpenAI (Republic Pre-IPO)
+    aliases:
+    - openai (republic pre-ipo)
+    - preopai
+    ambiguous: false
+    coingecko_id: openai-republic-pre-ipo
+    mint_address: 8jo8yuaQj2t48rKKUy5V7txxVihDo1Ayb2HvuBwSisS3
+    market_cap_usd: 27633438
+  NYC:
+    name: NYC
+    aliases:
+    - nyc
+    ambiguous: true
+    coingecko_id: nyc-token
+    mint_address: Ho5fkxk9uqUuVN5kt7TUFacduWCpKPAuYkM9HD3KAXA2
+    market_cap_usd: 25912483
+    context_keywords:
+    - jupiter
+    - nyc
+    - raydium
+    - solana
+    - spl
+  INF:
+    name: Sanctum Infinity
+    aliases:
+    - inf
+    - sanctum infinity
+    ambiguous: false
+    coingecko_id: socean-staked-sol
+    mint_address: 5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm
+    market_cap_usd: 25775945
+  FO:
+    name: Official FO
+    aliases:
+    - fo
+    - official fo
+    ambiguous: true
+    coingecko_id: official-fo
+    mint_address: JDzPbXboQYWVmdxXS3LbvjM52RtsV1QaSv2AzoCiai2o
+    market_cap_usd: 25682681
+    context_keywords:
+    - jupiter
+    - official fo
+    - raydium
+    - solana
+    - spl
+  FIDA:
+    name: Bonfida
+    aliases:
+    - bonfida
+    - fida
+    ambiguous: false
+    coingecko_id: bonfida
+    mint_address: EchesyfXePKdLtoiZSL8pBe8Myagyy8ZRqsACNCFGnvp
+    market_cap_usd: 25116322
+  MANIFEST:
+    name: Manifesting
+    aliases:
+    - manifest
+    - manifesting
+    ambiguous: true
+    coingecko_id: manifesting
+    mint_address: BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump
+    market_cap_usd: 24574281
+    context_keywords:
+    - jupiter
+    - manifesting
+    - raydium
+    - solana
+    - spl
+  ZEREBRO:
+    name: Zerebro
+    aliases:
+    - zerebro
+    ambiguous: false
+    coingecko_id: zerebro
+    mint_address: 8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn
+    market_cap_usd: 24105509
+  OZA:
+    name: Ozapay
+    aliases:
+    - oza
+    - ozapay
+    ambiguous: false
+    coingecko_id: ozapay
+    mint_address: 67iVSrbgQKiPjttU9uXx9CXUoS1Si3XUhrXeiNAUUZSR
+    market_cap_usd: 23218749
+  QKA:
+    name: Qkacoin
+    aliases:
+    - qka
+    - qkacoin
+    ambiguous: false
+    coingecko_id: qkacoin
+    mint_address: mtQ5jWgCqrgBiSut29b4HV19RkMBGA6vidwTMqhNmyy
+    market_cap_usd: 22150498
+  INC:
+    name: Incrypt
+    aliases:
+    - inc
+    - incrypt
+    ambiguous: true
+    coingecko_id: incrypt
+    mint_address: Fe5c469ADZyvnZrB8gdDsYt5eLKodaVYhYJCdunVr1nA
+    market_cap_usd: 20599823
+    context_keywords:
+    - incrypt
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  PIPPIN:
+    name: pippin
+    aliases:
+    - pippin
+    ambiguous: true
+    coingecko_id: pippin
+    mint_address: Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump
+    market_cap_usd: 19155608
+    context_keywords:
+    - jupiter
+    - pippin
+    - raydium
+    - solana
+    - spl
+  PONKE:
+    name: PONKE
+    aliases:
+    - ponke
+    ambiguous: false
+    coingecko_id: ponke
+    mint_address: 5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC
+    market_cap_usd: 18453635
+  LAYER:
+    name: Solayer
+    aliases:
+    - layer
+    - solayer
+    ambiguous: true
+    coingecko_id: solayer
+    mint_address: LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc
+    market_cap_usd: 18094453
+    context_keywords:
+    - jupiter
+    - raydium
+    - solana
+    - solayer
+    - spl
+  MARSMI:
+    name: MarsMi
+    aliases:
+    - marsmi
+    ambiguous: false
+    coingecko_id: marsmi
+    mint_address: GqXX9MfkURBZ5cFym9HDzqTL7uZkjtCSqLkUSe2xpump
+    market_cap_usd: 18033997
+  RIV:
+    name: RIV Coin
+    aliases:
+    - riv
+    - riv coin
+    ambiguous: false
+    coingecko_id: riv-coin
+    mint_address: 2bpT3ksMdwdZ6DuHyq3FDUr7HDwvZ5DRZoT1fUPALJaH
+    market_cap_usd: 17729236
+  DOOD:
+    name: Doodles
+    aliases:
+    - dood
+    - doodles
+    ambiguous: false
+    coingecko_id: doodles
+    mint_address: DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV
+    market_cap_usd: 17363831
+  UFD:
+    name: Unicorn Fart Dust
+    aliases:
+    - ufd
+    - unicorn fart dust
+    ambiguous: false
+    coingecko_id: unicorn-fart-dust
+    mint_address: eL5fUxj2J4CiQsmW85k5FG9DvuQjjUoBHoQBi2Kpump
+    market_cap_usd: 17105612
+  PUMPCADE:
+    name: PUMPCADE
+    aliases:
+    - pumpcade
+    ambiguous: false
+    coingecko_id: pumpcade
+    mint_address: Eg2ymQ2aQqjMcibnmTt8erC6Tvk9PVpJZCxvVPJz2agu
+    market_cap_usd: 17102278
+  WET:
+    name: HumidiFi
+    aliases:
+    - humidifi
+    - wet
+    ambiguous: true
+    coingecko_id: humidifi
+    mint_address: WETZjtprkDMCcUxPi9PfWnowMRZkiGGHDb9rABuRZ2U
+    market_cap_usd: 17043669
+    context_keywords:
+    - humidifi
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  READY:
+    name: Ready Cards
+    aliases:
+    - ready
+    - ready cards
+    ambiguous: true
+    coingecko_id: ready
+    mint_address: HKJHsYJHMVK5VRyHHk5GhvzY9tBAAtPvDkZfDH6RLDTd
+    market_cap_usd: 16206291
+    context_keywords:
+    - jupiter
+    - raydium
+    - ready cards
+    - solana
+    - spl
+  AURA:
+    name: aura
+    aliases:
+    - aura
+    ambiguous: true
+    coingecko_id: aura-on-sol
+    mint_address: DtR4D9FtVoTX2569gaL837ZgrB6wNjj6tkmnX9Rdk9B2
+    market_cap_usd: 16158836
+    context_keywords:
+    - aura
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  DRIFT:
+    name: Drift Protocol
+    aliases:
+    - drift
+    - drift protocol
+    ambiguous: true
+    coingecko_id: drift-protocol
+    mint_address: DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7
+    market_cap_usd: 16148086
+    context_keywords:
+    - drift protocol
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  GOAT:
+    name: Goatseus Maximus
+    aliases:
+    - goat
+    - goatseus maximus
+    ambiguous: true
+    coingecko_id: goatseus-maximus
+    mint_address: CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump
+    market_cap_usd: 16085909
+    context_keywords:
+    - goatseus maximus
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  VINE:
+    name: Vine
+    aliases:
+    - vine
+    ambiguous: true
+    coingecko_id: vine
+    mint_address: 6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump
+    market_cap_usd: 15890270
+    context_keywords:
+    - jupiter
+    - raydium
+    - solana
+    - spl
+    - vine
+  COAR:
+    name: Chinese Oil Asset Reserve
+    aliases:
+    - chinese oil asset reserve
+    - coar
+    ambiguous: false
+    coingecko_id: chinese-oil-asset-reserve
+    mint_address: CoARSp4P9Yr7MEnKMZE7chyAkK3mNbPFyArdQeMm9a1G
+    market_cap_usd: 15618315
+  THEROS:
+    name: Theros
+    aliases:
+    - theros
+    ambiguous: false
+    coingecko_id: theros
+    mint_address: 2UfBjNeDwzZsoUnr3hNKF4vkzAgiGmBNYCAxLq72cPa2
+    market_cap_usd: 15593818
+  FARTBOY:
+    name: Fartboy
+    aliases:
+    - fartboy
+    ambiguous: false
+    coingecko_id: fartboy
+    mint_address: y1AZt42vceCmStjW4zetK3VoNarC1VxJ5iDjpiupump
+    market_cap_usd: 14728807
+  ASTEROID:
+    name: Asteroid The Space Shiba Inu
+    aliases:
+    - asteroid
+    - asteroid the space shiba inu
+    ambiguous: true
+    coingecko_id: asteroid-the-space-shiba-inu
+    mint_address: 4UeLCRqARmfb6e6KQijtiktqqXUxbfk6jZng7DhuBAGS
+    market_cap_usd: 14348308
+    context_keywords:
+    - asteroid the space shiba inu
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  BERT:
+    name: Bertram The Pomeranian
+    aliases:
+    - bert
+    - bertram the pomeranian
+    ambiguous: true
+    coingecko_id: bertram-the-pomeranian
+    mint_address: HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump
+    market_cap_usd: 13409985
+    context_keywords:
+    - bertram the pomeranian
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  ARCANE:
+    name: Arcane
+    aliases:
+    - arcane
+    ambiguous: true
+    coingecko_id: arcane-2
+    mint_address: 3jSL5nnnYcRLmTqFmwvY1Mikh42fQsT7p7NvXPYzanon
+    market_cap_usd: 13223662
+    context_keywords:
+    - arcane
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  BUTTCOIN:
+    name: Buttcoin
+    aliases:
+    - buttcoin
+    ambiguous: false
+    coingecko_id: buttcoin-7
+    mint_address: Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump
+    market_cap_usd: 13005891
+  SONIC:
+    name: Sonic SVM
+    aliases:
+    - sonic
+    - sonic svm
+    ambiguous: true
+    coingecko_id: sonic-svm
+    mint_address: SonicxvLud67EceaEzCLRnMTBqzYUUYNr93DBkBdDES
+    market_cap_usd: 12931060
+    context_keywords:
+    - jupiter
+    - raydium
+    - solana
+    - sonic svm
+    - spl
+  TNSR:
+    name: Tensor
+    aliases:
+    - tensor
+    - tnsr
+    ambiguous: false
+    coingecko_id: tensor
+    mint_address: TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6
+    market_cap_usd: 12419604
+  EITHER:
+    name: Eitherway
+    aliases:
+    - either
+    - eitherway
+    ambiguous: true
+    coingecko_id: eitherway
+    mint_address: HmBdm8vbisABUjkxms6ZUnoaXbfwFM6ymxShWfAENaoi
+    market_cap_usd: 12041403
+    context_keywords:
+    - eitherway
+    - jupiter
+    - raydium
+    - solana
+    - spl
+  MONJI:
+    name: monji
+    aliases:
+    - monji
+    ambiguous: false
+    coingecko_id: monji
+    mint_address: AeVzGq6z1RndB9Tk9dGT6RPADjZJpQwX6tudqSRkmAgp
+    market_cap_usd: 12019227

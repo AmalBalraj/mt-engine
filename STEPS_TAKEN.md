@@ -1095,3 +1095,149 @@ The live 7-day history available here generated only HOLD decisions, so
 the requested 30-70% hit-rate sanity check is not meaningful on this
 sample. The correlator is covered by deterministic unit tests with BUY
 good/bad/stale cases.
+
+---
+
+# Session 2026-05-29 — Meme-coin tuning + configurable thresholds + live verification
+
+Goal: get frequent BUY/SELL/HOLD calls for volatile Solana DEX meme coins.
+All 128 tests passing at session start, engine running but emitting only
+HOLDs because (a) social sentiment was zero (b) BUY threshold was 0.40 and
+price-momentum signals maxed at ~0.17 without sentiment.
+
+## 1. Configurable decision thresholds
+
+- `config/settings.py` — added four fields:
+    `decision_buy_threshold` (default 0.40),
+    `decision_strong_buy_threshold` (0.70),
+    `decision_sell_threshold` (-0.40),
+    `decision_strong_sell_threshold` (-0.70).
+  All loaded from env / `.env` via pydantic-settings.
+- `src/scoring/decision_mapper.py` — `map_score_to_action()` already accepted
+  an optional `DecisionThresholds` dataclass (reads from env via `from_env()`).
+  No further change needed here.
+- `src/scoring/loop.py` — `ScoringLoop.__init__` already accepted
+  `thresholds: DecisionThresholds | None` and passed it through to
+  `map_score_to_action()`. No change needed.
+- `src/__main__.py` — constructs `DecisionThresholds` from `EngineSettings`,
+  logs them at startup ("Decision thresholds: BUY>=0.15 …"), and passes to
+  `ScoringLoop(… thresholds=thresholds)`.
+
+## 2. Meme-coin config tuning
+
+Three config files rewritten for volatile DEX tokens:
+
+- `config/weights.yaml` — price-momentum-heavy:
+  `w1_sentiment=0.20, w2_velocity=0.10, w3_price_momentum=0.55,
+   w4_confluence=0.10, w5_manipulation=0.05`.
+  Original defaults: s=0.30 v=0.25 m=0.30 c=0.10 n=0.05.
+
+- `config/risk.yaml` — relaxed gate:
+  `min_liquidity_usd=10000` (was 50000),
+  `cooldown_minutes=5` (was 15),
+  `max_daily_decisions_per_ticker=50` (was 20),
+  `max_price_gap_pct=25.0` (was 10.0).
+
+- `.env` — added meme-coin thresholds:
+  `DECISION_BUY_THRESHOLD=0.15`, `DECISION_STRONG_BUY_THRESHOLD=0.40`,
+  `DECISION_SELL_THRESHOLD=-0.15`, `DECISION_STRONG_SELL_THRESHOLD=-0.40`.
+
+## 3. Restart and verification
+
+- `pkill -f "python3 -m src"` then `cd /home/amal/mt-engine && python3 -m src`
+- Health endpoint confirmed all components running on `:8082`
+- Verified settings loaded: `buy_threshold: 0.15`, weights from new YAML,
+  risk from new YAML
+
+## 4. Live pipeline test — injected data → STRONG_BUY confirmed
+
+Injected fresh market snapshots (price pump simulated) and bullish social
+posts for BONK, WIF, POPCAT via Python/Redis. Reset consumer groups so the
+engine picked up new data.
+
+Results after one scoring tick:
+- **WIF: STRONG_BUY** (score=0.4909, momentum_signal=0.910, Δ5m=+7.6%)
+- **POPCAT: STRONG_BUY** (score=0.4869, momentum_signal=0.885, Δ5m=+7.0%)
+- Reasons: `["price_breaking_5m_high"]`
+- Risk gate: passed all checks on first emission
+
+Subsequent ticks within the 5-minute cooldown correctly suppressed duplicate
+signals (action downgraded to HOLD with `checks_failed=["cooldown_active"]`).
+
+The lowered thresholds (BUY≥0.15, STRONG_BUY≥0.40) work correctly: a ~7%
+price move alone (no sentiment) crosses STRONG_BUY with w3=0.55.
+
+## 5. Root cause of earlier all-HOLD behavior
+
+- mt-scraper was NOT running — no fresh market or social data flowing
+- Social sentiment was 0.0 for all tickers (manually injected posts from
+  ~5 hours earlier had expired from the 15-minute rolling window)
+- Market snapshots were 58+ minutes old — `price_change_5m` computed to 0
+  (no snapshots within the 5-minute window)
+- Without sentiment or price change, composite scores maxed at ~0.17,
+  well below the original BUY threshold of 0.40
+
+**Fix summary:** Tuned weights toward price momentum (0.55), lowered BUY
+threshold to 0.15, relaxed risk gate for micro-cap meme coins. Engine now
+produces STRONG_BUY on ≥7% price moves even without social data. For
+continuous live operation, mt-scraper must be running to feed
+`social:raw` and `market:raw` streams.
+
+---
+
+## 6. Retarget engine to Solana mid-cap alt coins (Opus 4.8, 2026-05-30)
+
+**Goal:** align the engine with the retargeted mt-scraper (Solana-native top-100
+by market cap; mid-caps + memecoins) and stop running the meme-coin profile.
+
+### Watchlist
+- Synced `config/watchlist.yaml` to mt-scraper's Solana-native top-100 (was a
+  mixed BTC/ETH/L1 list). Old list saved as `config/watchlist.memecoins.bak.yaml`.
+- All 11 tokens with existing market history (SOL, JTO, BOME, POPCAT, TNSR, MEW,
+  WIF, BONK, PYTH, JUP, DRIFT) are in the new list, so backtests still validate
+  against the real universe (a subset of it).
+
+### Re-tuned from meme profile → mid-cap profile
+| Knob | Meme | Mid-cap | Why |
+|---|---|---|---|
+| w1_sentiment | 0.20 | 0.30 | mid-caps have real, tradeable social signal |
+| w2_velocity | 0.10 | 0.20 | mention spikes matter |
+| w3_price_momentum | 0.55 | 0.35 | stop chasing tops; mid-caps trend smoother |
+| BUY / STRONG_BUY | 0.15 / 0.40 | 0.25 / 0.50 | fewer, higher-conviction trades |
+| min_liquidity | $10k | $100k | screen illiquid pumps |
+| cooldown | 5 min | 15 min | less overtrading |
+| daily cap/ticker | 50 | 15 | less churn |
+| max_price_gap | 25% | 12% | a >12% mid-cap gap = stale/bad print |
+
+### Infrastructure fixes found while building the profit test
+1. **Backtest ignored decision thresholds** — `engine.py` hardcoded the default
+   0.40/0.70 thresholds instead of the live `.env` thresholds, so backtests did
+   NOT reflect live behavior. Wired `DecisionThresholds` through
+   `BacktestRunConfig` / CLI (`from_env`) / sweep. (Critical for valid testing.)
+2. **Quota counter leaked into live state and across runs** — the risk gate
+   hardcoded `engine:quota:{ticker}:{day}` (live namespace), so backtest runs
+   (a) polluted the live engine's quota and (b) accumulated across runs until
+   every ticker hit its daily cap and all decisions were force-HOLD'd. Routed
+   `QUOTA_PREFIX` / `BLOCKED_PREFIX` through the store so the backtest store
+   namespaces them under `engine:backtest:*` (cleared on reset).
+3. **Crash on `id`-less stream entries** — newer mt-scraper market payloads omit
+   `id`; `InboundMarketSnapshot/SocialPost.from_json` now default it.
+
+### Profit testing — honest result
+`scripts/tune_midcap.py` sweeps weights × thresholds × risk over the historical
+streams and ranks by edge-per-trade with a minimum-trade guard.
+
+- Data available: **42h, 11 tokens** (old meme snapshots; new mid-cap tokens have
+  no market history yet). This window was a **downtrend** for those tokens.
+- Across all 72 swept configs the **max scoreable trades was 4** (mean 2); 0
+  configs reached even 5. **Too thin to optimize or to claim profitability.**
+- Clean meme-vs-mid-cap comparison: meme = 33 actionable / 10 scoreable / 60%
+  win / **−0.21%**; mid-cap = 14 actionable / 2 scoreable / **−0.09%**. Both
+  negative; mid-cap trades less and bleeds less.
+
+**Conclusion / next step:** the mid-cap config is defensible on first principles
+and less loss-prone here, but profitability is NOT established. Real validation
+requires running the retargeted mt-scraper to accumulate days–weeks of mid-cap
+market+social data, then re-running `python3 scripts/tune_midcap.py` (now valid
+thanks to the threshold + quota fixes). Do not treat the engine as profitable
+until that sweep shows a positive edge over a statistically meaningful trade count.

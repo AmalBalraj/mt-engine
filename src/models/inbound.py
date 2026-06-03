@@ -39,7 +39,7 @@ class InboundSocialPost:
         if cred is None:
             cred = _to_float(author.get("credibility_score"))
         return cls(
-            id=data["id"],
+            id=str(data.get("id", "")),
             source=data["source"],
             channel=data.get("channel", ""),
             body=data.get("body", ""),
@@ -71,7 +71,7 @@ class InboundMarketSnapshot:
         data = json.loads(raw)
         meta = data.get("raw_metadata") or {}
         return cls(
-            id=data["id"],
+            id=str(data.get("id", "")),
             channel=data.get("channel", ""),
             tickers_mentioned=list(data.get("tickers_mentioned") or []),
             price_usd=_to_float(meta.get("price_usd")),

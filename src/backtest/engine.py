@@ -15,7 +15,7 @@ from src.backtest.state import BacktestStateStore
 from src.manipulation.detector import text_signature
 from src.models.decision import Decision
 from src.models.inbound import InboundMarketSnapshot, InboundSocialPost
-from src.scoring.decision_mapper import map_score_to_action
+from src.scoring.decision_mapper import DecisionThresholds, map_score_to_action
 from src.scoring.loop import _context_from_state
 from src.scoring.risk_config import RiskConfig
 from src.scoring.risk_gate import RiskSanityGate
@@ -31,6 +31,7 @@ class BacktestRunConfig:
     ticker_filter: set[str] | None = None
     weights: ScoringWeights = ScoringWeights()
     risk_config: RiskConfig = RiskConfig()
+    thresholds: DecisionThresholds = DecisionThresholds()
     results_dir: Path = Path("backtest_results")
 
 
@@ -118,8 +119,8 @@ class BacktestReplayEngine:
                     "composite_score": f"{result.score:.6f}",
                 },
             )
-            action = map_score_to_action(result.score)
-            gate_result = await self.gate.evaluate(ticker, action, state, now_ms=now_ms)
+            action = map_score_to_action(result.score, self.config.thresholds)
+            gate_result = await self.gate.evaluate(ticker, action, state, now_ms=now_ms, components=result.components)
             if gate_result.risk_gate.checks_failed:
                 self.blocked_reasons.update(gate_result.risk_gate.checks_failed)
             if not gate_result.publish:
@@ -166,6 +167,7 @@ class BacktestReplayEngine:
             "ticker_filter": sorted(self.config.ticker_filter or []),
             "weights": asdict(self.config.weights),
             "risk_config": self.config.risk_config.model_dump(),
+            "thresholds": asdict(self.config.thresholds),
         }
 
     async def _apply_market(self, payload: bytes, ts: datetime) -> set[str]:

@@ -104,6 +104,11 @@ class TickerStateStore:
     MARKET_PREFIX = "engine:market"
     MENTIONS_PREFIX = "engine:mentions"
     MANIPULATION_PREFIX = "engine:manipulation"
+    # Risk-gate counters. Routed through the store (not hardcoded in the gate)
+    # so the backtest store can namespace them under engine:backtest:* — otherwise
+    # backtest runs leak quota into live state and accumulate across runs.
+    QUOTA_PREFIX = "engine:quota"
+    BLOCKED_PREFIX = "engine:gate:blocked"
 
     def __init__(self, redis_client: redis.Redis):
         self.redis = redis_client

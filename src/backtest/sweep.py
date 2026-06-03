@@ -3,7 +3,6 @@ from __future__ import annotations
 import itertools
 import json
 from dataclasses import asdict
-from pathlib import Path
 
 import yaml
 
@@ -31,6 +30,7 @@ async def run_sweep(redis_client, base_config: BacktestRunConfig, grid_path: str
             ticker_filter=base_config.ticker_filter,
             weights=weights,
             risk_config=base_config.risk_config,
+            thresholds=base_config.thresholds,
             results_dir=base_config.results_dir,
         )
         result = await BacktestReplayEngine(redis_client, config).run()

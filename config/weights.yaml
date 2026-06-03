@@ -1,5 +1,15 @@
+# Solana mid-cap alt-coin config — balanced sentiment + momentum.
+# Mid-caps (JUP, JTO, RAY, PYTH, ORCA, KMNO, HNT, PENGU…) have real liquidity,
+# genuine social discussion, and trend more smoothly than fresh memecoins, so we
+# pull weight OFF raw price-chasing and back toward sentiment/velocity.
+#
+# Profile history (config/watchlist.memecoins.bak.yaml is the prior meme list):
+#   meme:    s=0.20 v=0.10 m=0.55 c=0.10 n=0.05  (chase the chart)
+#   mid-cap: s=0.30 v=0.20 m=0.35 c=0.10 n=0.05  (this file)
+#   default: s=0.30 v=0.25 m=0.30 c=0.10 n=0.05  (ARCHITECTURE.md)
+
 w1_sentiment:        0.30
-w2_velocity:         0.25
-w3_price_momentum:   0.30
+w2_velocity:         0.20
+w3_price_momentum:   0.35
 w4_confluence:       0.10
 w5_manipulation:     0.05

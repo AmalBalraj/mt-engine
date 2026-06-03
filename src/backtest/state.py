@@ -11,6 +11,8 @@ class BacktestStateStore(TickerStateStore):
     MARKET_PREFIX = "engine:backtest:state:market"
     MENTIONS_PREFIX = "engine:backtest:state:mentions"
     MANIPULATION_PREFIX = "engine:backtest:state:manipulation"
+    QUOTA_PREFIX = "engine:backtest:quota"
+    BLOCKED_PREFIX = "engine:backtest:gate:blocked"
 
 
 __all__ = ["BacktestStateStore"]

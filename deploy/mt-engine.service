@@ -1,0 +1,24 @@
+[Unit]
+Description=mt-engine — crypto sentiment decision engine
+Documentation=file:///home/amal/mt-engine/ARCHITECTURE.md
+# Redis runs as a docker container (mt-scraper compose); wait for docker + net.
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=amal
+Group=amal
+WorkingDirectory=/home/amal/mt-engine
+# pydantic-settings reads .env relative to WorkingDirectory — no EnvironmentFile
+# needed. HOME=/home/amal is set automatically for User=amal, so ~/.local
+# (packages) and ~/.cache/huggingface (FinBERT model) resolve.
+ExecStart=/usr/bin/python3 -m src
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=mt-engine
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,577 @@
+{
+  "/home/amal/mt-engine/.claude/settings.local.json": {
+    "mtime": 1780064024.6261485,
+    "ast_hash": "c5018c2afc22c3b0130199be052c0428",
+    "semantic_hash": "c5018c2afc22c3b0130199be052c0428"
+  },
+  "/home/amal/mt-engine/config/settings.py": {
+    "mtime": 1780049305.4359145,
+    "ast_hash": "5ab3e4485cca1f6dbf5378ed570b6a58",
+    "semantic_hash": "5ab3e4485cca1f6dbf5378ed570b6a58"
+  },
+  "/home/amal/mt-engine/config/__init__.py": {
+    "mtime": 1779961038.2369056,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/amal/mt-engine/src/logging_config.py": {
+    "mtime": 1780008272.18108,
+    "ast_hash": "886892c15f9f32570bbe9733c8d39801",
+    "semantic_hash": "886892c15f9f32570bbe9733c8d39801"
+  },
+  "/home/amal/mt-engine/src/__init__.py": {
+    "mtime": 1779961015.5807748,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/amal/mt-engine/src/watchlist.py": {
+    "mtime": 1779961084.3801723,
+    "ast_hash": "494733ea9b2ef6643a1b7ee6da2c3b9f",
+    "semantic_hash": "494733ea9b2ef6643a1b7ee6da2c3b9f"
+  },
+  "/home/amal/mt-engine/src/redis_client.py": {
+    "mtime": 1779961075.9121234,
+    "ast_hash": "5f2802c64cc2f9bd0f7eb0c2b8552704",
+    "semantic_hash": "5f2802c64cc2f9bd0f7eb0c2b8552704"
+  },
+  "/home/amal/mt-engine/src/__main__.py": {
+    "mtime": 1780049316.7199788,
+    "ast_hash": "a1efaa1a7037db2c4be2ca0138a9e94c",
+    "semantic_hash": "a1efaa1a7037db2c4be2ca0138a9e94c"
+  },
+  "/home/amal/mt-engine/src/sentiment/openai_compat.py": {
+    "mtime": 1780049253.2476168,
+    "ast_hash": "bc9290b9d90739c10d27422ed28627d0",
+    "semantic_hash": "bc9290b9d90739c10d27422ed28627d0"
+  },
+  "/home/amal/mt-engine/src/sentiment/batcher.py": {
+    "mtime": 1780012533.9865134,
+    "ast_hash": "46b073ad790a6c6a2a201562e653e60c",
+    "semantic_hash": "46b073ad790a6c6a2a201562e653e60c"
+  },
+  "/home/amal/mt-engine/src/sentiment/llm.py": {
+    "mtime": 1780049588.4355288,
+    "ast_hash": "6dc995c56568fade203a7c314e55bbdb",
+    "semantic_hash": "6dc995c56568fade203a7c314e55bbdb"
+  },
+  "/home/amal/mt-engine/src/sentiment/vader.py": {
+    "mtime": 1779963040.0929592,
+    "ast_hash": "26712ca71027c8c9e668dbbe73ee7c56",
+    "semantic_hash": "26712ca71027c8c9e668dbbe73ee7c56"
+  },
+  "/home/amal/mt-engine/src/sentiment/finbert.py": {
+    "mtime": 1780009956.2678974,
+    "ast_hash": "224ca9acde702d857cce39ba1015b78f",
+    "semantic_hash": "224ca9acde702d857cce39ba1015b78f"
+  },
+  "/home/amal/mt-engine/src/sentiment/__init__.py": {
+    "mtime": 1779963030.8569074,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/amal/mt-engine/src/publisher/publisher.py": {
+    "mtime": 1779961197.3998256,
+    "ast_hash": "9724b4cd45f7802067c70c276fb64ad1",
+    "semantic_hash": "9724b4cd45f7802067c70c276fb64ad1"
+  },
+  "/home/amal/mt-engine/src/publisher/scored.py": {
+    "mtime": 1779963149.0305717,
+    "ast_hash": "782388f789685168b796016ad5dd7c8e",
+    "semantic_hash": "782388f789685168b796016ad5dd7c8e"
+  },
+  "/home/amal/mt-engine/src/publisher/__init__.py": {
+    "mtime": 1779961027.221842,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/amal/mt-engine/src/manipulation/config.py": {
+    "mtime": 1780010078.2546008,
+    "ast_hash": "7a3e8889a14de8567dd9c2a61e713a16",
+    "semantic_hash": "7a3e8889a14de8567dd9c2a61e713a16"
+  },
+  "/home/amal/mt-engine/src/manipulation/__init__.py": {
+    "mtime": 1780010074.449579,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/amal/mt-engine/src/manipulation/detector.py": {
+    "mtime": 1780010102.1817389,
+    "ast_hash": "39bfa188e3970a07b4fe21729a686a94",
+    "semantic_hash": "39bfa188e3970a07b4fe21729a686a94"
+  },
+  "/home/amal/mt-engine/src/health/server.py": {
+    "mtime": 1779961126.2044141,
+    "ast_hash": "ce50f5a1cab9b95bc4edf548670ffd69",
+    "semantic_hash": "ce50f5a1cab9b95bc4edf548670ffd69"
+  },
+  "/home/amal/mt-engine/src/health/heartbeat.py": {
+    "mtime": 1779961115.09035,
+    "ast_hash": "98505eecc265be488fc00cec63631c9d",
+    "semantic_hash": "98505eecc265be488fc00cec63631c9d"
+  },
+  "/home/amal/mt-engine/src/health/__init__.py": {
+    "mtime": 1779961029.829857,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/amal/mt-engine/src/state/__init__.py": {
+    "mtime": 1779961021.4608088,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/amal/mt-engine/src/state/store.py": {
+    "mtime": 1780010061.447504,
+    "ast_hash": "39fdf5bf4fd4f30837aa4044a8f0e33a",
+    "semantic_hash": "39fdf5bf4fd4f30837aa4044a8f0e33a"
+  },
+  "/home/amal/mt-engine/src/models/decision.py": {
+    "mtime": 1780007882.0288725,
+    "ast_hash": "596fe587596b6a76c985cd330647a81e",
+    "semantic_hash": "596fe587596b6a76c985cd330647a81e"
+  },
+  "/home/amal/mt-engine/src/models/inbound.py": {
+    "mtime": 1780010022.2002776,
+    "ast_hash": "cd9384b3c4058b3bfdac284c0e1ebf03",
+    "semantic_hash": "cd9384b3c4058b3bfdac284c0e1ebf03"
+  },
+  "/home/amal/mt-engine/src/models/scored.py": {
+    "mtime": 1780010011.0642135,
+    "ast_hash": "041c2d2258e77e2142e706b0cfa24323",
+    "semantic_hash": "041c2d2258e77e2142e706b0cfa24323"
+  },
+  "/home/amal/mt-engine/src/models/__init__.py": {
+    "mtime": 1779961032.3058712,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/amal/mt-engine/src/consumers/base.py": {
+    "mtime": 1780010158.0500605,
+    "ast_hash": "f08723579b42e1004addc0ad9e637e1a",
+    "semantic_hash": "f08723579b42e1004addc0ad9e637e1a"
+  },
+  "/home/amal/mt-engine/src/consumers/social.py": {
+    "mtime": 1780010136.4369361,
+    "ast_hash": "f2344e3d17d4ae3f15ffee2428cca4ae",
+    "semantic_hash": "f2344e3d17d4ae3f15ffee2428cca4ae"
+  },
+  "/home/amal/mt-engine/src/consumers/market.py": {
+    "mtime": 1779961160.2076106,
+    "ast_hash": "0821a00eb5e37676e057c0dc81bdfc81",
+    "semantic_hash": "0821a00eb5e37676e057c0dc81bdfc81"
+  },
+  "/home/amal/mt-engine/src/consumers/__init__.py": {
+    "mtime": 1779961018.756793,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/amal/mt-engine/src/backtest/engine.py": {
+    "mtime": 1780012157.9513733,
+    "ast_hash": "be847245a447f6c4f34f3673ca29c7a0",
+    "semantic_hash": "be847245a447f6c4f34f3673ca29c7a0"
+  },
+  "/home/amal/mt-engine/src/backtest/loader.py": {
+    "mtime": 1780012080.314932,
+    "ast_hash": "6c061d2bf3ff3cd6bb8c653e68b75ae9",
+    "semantic_hash": "6c061d2bf3ff3cd6bb8c653e68b75ae9"
+  },
+  "/home/amal/mt-engine/src/backtest/safety.py": {
+    "mtime": 1780012080.2219317,
+    "ast_hash": "eb62262d239e32f40614e44137c28186",
+    "semantic_hash": "eb62262d239e32f40614e44137c28186"
+  },
+  "/home/amal/mt-engine/src/backtest/__init__.py": {
+    "mtime": 1780012158.211375,
+    "ast_hash": "20628d2e8b01fac470d3aa1c6bef7153",
+    "semantic_hash": "20628d2e8b01fac470d3aa1c6bef7153"
+  },
+  "/home/amal/mt-engine/src/backtest/metrics.py": {
+    "mtime": 1780012080.4879332,
+    "ast_hash": "a5cf07b8f269c5c6666961ab17376246",
+    "semantic_hash": "a5cf07b8f269c5c6666961ab17376246"
+  },
+  "/home/amal/mt-engine/src/backtest/state.py": {
+    "mtime": 1780012480.2552075,
+    "ast_hash": "18c25e9d556e3eba7388a4a421e77c42",
+    "semantic_hash": "18c25e9d556e3eba7388a4a421e77c42"
+  },
+  "/home/amal/mt-engine/src/backtest/sweep.py": {
+    "mtime": 1780012158.034374,
+    "ast_hash": "98792e01b761bdc64450913a44b78955",
+    "semantic_hash": "98792e01b761bdc64450913a44b78955"
+  },
+  "/home/amal/mt-engine/src/backtest/__main__.py": {
+    "mtime": 1780012158.1323745,
+    "ast_hash": "62419ff80b582132c815a556106ea07a",
+    "semantic_hash": "62419ff80b582132c815a556106ea07a"
+  },
+  "/home/amal/mt-engine/src/backtest/outcomes.py": {
+    "mtime": 1780012080.4019327,
+    "ast_hash": "48bb5e96067c485e7afd3fcb65dd49de",
+    "semantic_hash": "48bb5e96067c485e7afd3fcb65dd49de"
+  },
+  "/home/amal/mt-engine/src/scoring/risk_gate.py": {
+    "mtime": 1780049743.0244138,
+    "ast_hash": "af0492baed6aa441eebaf8fff56723a9",
+    "semantic_hash": "af0492baed6aa441eebaf8fff56723a9"
+  },
+  "/home/amal/mt-engine/src/scoring/loop.py": {
+    "mtime": 1780010164.4720976,
+    "ast_hash": "268d98619e241ad208fdc1b47b830c11",
+    "semantic_hash": "268d98619e241ad208fdc1b47b830c11"
+  },
+  "/home/amal/mt-engine/src/scoring/risk_config.py": {
+    "mtime": 1780049702.3001788,
+    "ast_hash": "7c010b55f7f506b0b080c3ff44feafbd",
+    "semantic_hash": "7c010b55f7f506b0b080c3ff44feafbd"
+  },
+  "/home/amal/mt-engine/src/scoring/weights.py": {
+    "mtime": 1779964183.7566788,
+    "ast_hash": "ed0885f9640aade4af2cb639ead98da4",
+    "semantic_hash": "ed0885f9640aade4af2cb639ead98da4"
+  },
+  "/home/amal/mt-engine/src/scoring/scorer.py": {
+    "mtime": 1779964394.0289295,
+    "ast_hash": "17aa3244912fc4e1271bbd0476d1d758",
+    "semantic_hash": "17aa3244912fc4e1271bbd0476d1d758"
+  },
+  "/home/amal/mt-engine/src/scoring/__init__.py": {
+    "mtime": 1779961024.086824,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/amal/mt-engine/src/scoring/decision_mapper.py": {
+    "mtime": 1779964418.3730733,
+    "ast_hash": "46b19813baac91ad17290345812893af",
+    "semantic_hash": "46b19813baac91ad17290345812893af"
+  },
+  "/home/amal/mt-engine/tests/test_risk_gate.py": {
+    "mtime": 1780049767.4205546,
+    "ast_hash": "91a42e81c1d0f2338978de7c3eabfdd7",
+    "semantic_hash": "91a42e81c1d0f2338978de7c3eabfdd7"
+  },
+  "/home/amal/mt-engine/tests/test_social_consumer.py": {
+    "mtime": 1779963253.7341611,
+    "ast_hash": "c24d89e6fcfa82c14ad852c57a4f9a79",
+    "semantic_hash": "c24d89e6fcfa82c14ad852c57a4f9a79"
+  },
+  "/home/amal/mt-engine/tests/test_manipulation_detector.py": {
+    "mtime": 1780010421.0205739,
+    "ast_hash": "46af3c5f2ef011356443e8e6bdcad841",
+    "semantic_hash": "46af3c5f2ef011356443e8e6bdcad841"
+  },
+  "/home/amal/mt-engine/tests/test_source_breakdown.py": {
+    "mtime": 1779964541.7727995,
+    "ast_hash": "42c510a5ab0dabf79a50046780a90262",
+    "semantic_hash": "42c510a5ab0dabf79a50046780a90262"
+  },
+  "/home/amal/mt-engine/tests/test_finbert.py": {
+    "mtime": 1780010339.8941073,
+    "ast_hash": "4a4a0d866e4474a436d84610f56cde9b",
+    "semantic_hash": "4a4a0d866e4474a436d84610f56cde9b"
+  },
+  "/home/amal/mt-engine/tests/test_multi_ticker_attribution.py": {
+    "mtime": 1779963313.671499,
+    "ast_hash": "3cc58809010df0a505cbd361c438620c",
+    "semantic_hash": "3cc58809010df0a505cbd361c438620c"
+  },
+  "/home/amal/mt-engine/tests/test_sentiment_state.py": {
+    "mtime": 1779963296.2334008,
+    "ast_hash": "cc22a70dc5d1340c0367e4f3175b106a",
+    "semantic_hash": "cc22a70dc5d1340c0367e4f3175b106a"
+  },
+  "/home/amal/mt-engine/tests/conftest.py": {
+    "mtime": 1779961261.5901966,
+    "ast_hash": "8261e5adea914fda1f48624aa39f3cac",
+    "semantic_hash": "8261e5adea914fda1f48624aa39f3cac"
+  },
+  "/home/amal/mt-engine/tests/test_publisher.py": {
+    "mtime": 1779964438.7931938,
+    "ast_hash": "a92ceb9405b51c4941cd66a16a16e799",
+    "semantic_hash": "a92ceb9405b51c4941cd66a16a16e799"
+  },
+  "/home/amal/mt-engine/tests/test_decision_mapper.py": {
+    "mtime": 1779964426.2811198,
+    "ast_hash": "c9d549083b6e35a78012ebd868885559",
+    "semantic_hash": "c9d549083b6e35a78012ebd868885559"
+  },
+  "/home/amal/mt-engine/tests/test_health_server.py": {
+    "mtime": 1779961315.0245054,
+    "ast_hash": "17f023e5d5637d07faf77efd89051c6f",
+    "semantic_hash": "17f023e5d5637d07faf77efd89051c6f"
+  },
+  "/home/amal/mt-engine/tests/test_backtest_loader.py": {
+    "mtime": 1780012221.335734,
+    "ast_hash": "1cfa9a847ba73f2459423007df50fb73",
+    "semantic_hash": "1cfa9a847ba73f2459423007df50fb73"
+  },
+  "/home/amal/mt-engine/tests/test_composite_scorer.py": {
+    "mtime": 1779964524.6856992,
+    "ast_hash": "b5e7aff53eb5d2923ebae084f5c69c9d",
+    "semantic_hash": "b5e7aff53eb5d2923ebae084f5c69c9d"
+  },
+  "/home/amal/mt-engine/tests/test_market_state.py": {
+    "mtime": 1779964486.2194731,
+    "ast_hash": "ce2055e9e3890b44b7faa75fab6e178c",
+    "semantic_hash": "ce2055e9e3890b44b7faa75fab6e178c"
+  },
+  "/home/amal/mt-engine/tests/test_social_tier_escalation.py": {
+    "mtime": 1780010391.634405,
+    "ast_hash": "d6b9b56402c4997112085176b6b4b546",
+    "semantic_hash": "d6b9b56402c4997112085176b6b4b546"
+  },
+  "/home/amal/mt-engine/tests/test_backtest_engine_sweep_cli.py": {
+    "mtime": 1780012221.5137348,
+    "ast_hash": "2add7c935da48c52f01832508f536bd0",
+    "semantic_hash": "2add7c935da48c52f01832508f536bd0"
+  },
+  "/home/amal/mt-engine/tests/test_scoring_loop.py": {
+    "mtime": 1780007932.1011553,
+    "ast_hash": "07a62db3114383724ccb0f236d446a80",
+    "semantic_hash": "07a62db3114383724ccb0f236d446a80"
+  },
+  "/home/amal/mt-engine/tests/__init__.py": {
+    "mtime": 1779961040.9789214,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/amal/mt-engine/tests/test_finbert_batcher.py": {
+    "mtime": 1780010350.80617,
+    "ast_hash": "8e4c65682ddcf9e3ff0066d2f6557d3f",
+    "semantic_hash": "8e4c65682ddcf9e3ff0066d2f6557d3f"
+  },
+  "/home/amal/mt-engine/tests/test_backtest_outcomes_metrics.py": {
+    "mtime": 1780012240.1138406,
+    "ast_hash": "c7288999a3aa4602c2f1c8313ec47973",
+    "semantic_hash": "c7288999a3aa4602c2f1c8313ec47973"
+  },
+  "/home/amal/mt-engine/tests/test_market_consumer.py": {
+    "mtime": 1779961900.803701,
+    "ast_hash": "c3a458ecd5b77cfec7adecc1b58fc3d2",
+    "semantic_hash": "c3a458ecd5b77cfec7adecc1b58fc3d2"
+  },
+  "/home/amal/mt-engine/tests/test_openai_compat.py": {
+    "mtime": 1780049410.6705146,
+    "ast_hash": "8d2fa34322c213193e2255cded15706b",
+    "semantic_hash": "8d2fa34322c213193e2255cded15706b"
+  },
+  "/home/amal/mt-engine/tests/test_llm_escalation.py": {
+    "mtime": 1780049597.5035806,
+    "ast_hash": "4fee17adf91127d7fa46df28ac583d72",
+    "semantic_hash": "4fee17adf91127d7fa46df28ac583d72"
+  },
+  "/home/amal/mt-engine/tests/test_vader_scorer.py": {
+    "mtime": 1779963265.3012264,
+    "ast_hash": "eac6811de96c31428510748949c9a5c2",
+    "semantic_hash": "eac6811de96c31428510748949c9a5c2"
+  },
+  "/home/amal/mt-engine/backtest_results/c964b2c90976e4dd.json": {
+    "mtime": 1780012633.47208,
+    "ast_hash": "344fe6cdb8af640f8f72103f769e168c",
+    "semantic_hash": "344fe6cdb8af640f8f72103f769e168c"
+  },
+  "/home/amal/mt-engine/backtest_results/c94b4f1c75e00d6d.json": {
+    "mtime": 1780012634.354085,
+    "ast_hash": "e799452db29e62cac066a101ced0fb99",
+    "semantic_hash": "e799452db29e62cac066a101ced0fb99"
+  },
+  "/home/amal/mt-engine/backtest_results/a133559912dfcbf8.json": {
+    "mtime": 1780012635.039089,
+    "ast_hash": "5576c74a2378fc21cc771cd420f01f49",
+    "semantic_hash": "5576c74a2378fc21cc771cd420f01f49"
+  },
+  "/home/amal/mt-engine/backtest_results/69e8455afc4e5abb.json": {
+    "mtime": 1780012634.0650835,
+    "ast_hash": "26c51dfdcc67f5ce672db3ca998e9438",
+    "semantic_hash": "26c51dfdcc67f5ce672db3ca998e9438"
+  },
+  "/home/amal/mt-engine/backtest_results/475202441d82a0a1.json": {
+    "mtime": 1780012633.7840817,
+    "ast_hash": "335e4e2286afcfca84218c7d5bb3b219",
+    "semantic_hash": "335e4e2286afcfca84218c7d5bb3b219"
+  },
+  "/home/amal/mt-engine/backtest_results/d5dbdd635c3680cf.json": {
+    "mtime": 1780012633.0330775,
+    "ast_hash": "545674f20b237536e2bc468cc6598ca4",
+    "semantic_hash": "545674f20b237536e2bc468cc6598ca4"
+  },
+  "/home/amal/mt-engine/backtest_results/356e36751fdcc5ea.json": {
+    "mtime": 1780012633.2070785,
+    "ast_hash": "7f26a281df75c6b49bbfbfcd1e6d5d9d",
+    "semantic_hash": "7f26a281df75c6b49bbfbfcd1e6d5d9d"
+  },
+  "/home/amal/mt-engine/backtest_results/1d1ad4b0999d3c94.json": {
+    "mtime": 1780012635.1340895,
+    "ast_hash": "2ee7e526e548dd8758330968ba8f97ce",
+    "semantic_hash": "2ee7e526e548dd8758330968ba8f97ce"
+  },
+  "/home/amal/mt-engine/backtest_results/58e484e47a5d9afa.json": {
+    "mtime": 1780012634.7090871,
+    "ast_hash": "dcf6d4cb2e8e7a900c106b0d1bf26ae1",
+    "semantic_hash": "dcf6d4cb2e8e7a900c106b0d1bf26ae1"
+  },
+  "/home/amal/mt-engine/backtest_results/08eabc36b4acab6f.json": {
+    "mtime": 1780012633.6630812,
+    "ast_hash": "bb187d31582ab805cdfacbd2d7dc152c",
+    "semantic_hash": "bb187d31582ab805cdfacbd2d7dc152c"
+  },
+  "/home/amal/mt-engine/backtest_results/fe3a85b5ee1fe828.json": {
+    "mtime": 1780012633.294079,
+    "ast_hash": "710544149adceca909148c7059c2528a",
+    "semantic_hash": "710544149adceca909148c7059c2528a"
+  },
+  "/home/amal/mt-engine/backtest_results/be2faec005ead13c.json": {
+    "mtime": 1780012634.9280882,
+    "ast_hash": "f83ba7131abb316f934e710bdbc0bba3",
+    "semantic_hash": "f83ba7131abb316f934e710bdbc0bba3"
+  },
+  "/home/amal/mt-engine/backtest_results/62b176e8006d6b13.json": {
+    "mtime": 1780012633.119078,
+    "ast_hash": "6206a217ebddb73c456e8e95d1e9fc47",
+    "semantic_hash": "6206a217ebddb73c456e8e95d1e9fc47"
+  },
+  "/home/amal/mt-engine/backtest_results/27bfcf56ce5da9f7.json": {
+    "mtime": 1780012633.965083,
+    "ast_hash": "800cbe591b26691fc89a5918508d92f8",
+    "semantic_hash": "800cbe591b26691fc89a5918508d92f8"
+  },
+  "/home/amal/mt-engine/backtest_results/9e56110f04261194.json": {
+    "mtime": 1780012634.2640846,
+    "ast_hash": "0bd9adf26e5b84aa5c5eee89888a1680",
+    "semantic_hash": "0bd9adf26e5b84aa5c5eee89888a1680"
+  },
+  "/home/amal/mt-engine/backtest_results/sweep_20260521000000_20260528000000.json": {
+    "mtime": 1780012635.3880908,
+    "ast_hash": "8a44ab9e062d5444b6986053d622544b",
+    "semantic_hash": "8a44ab9e062d5444b6986053d622544b"
+  },
+  "/home/amal/mt-engine/backtest_results/1666dd43de1dcb18.json": {
+    "mtime": 1780012623.5310235,
+    "ast_hash": "61ab06f6bdebebe66d195455ead2e888",
+    "semantic_hash": "61ab06f6bdebebe66d195455ead2e888"
+  },
+  "/home/amal/mt-engine/backtest_results/62c6a52f3a64a828.json": {
+    "mtime": 1780012633.3830795,
+    "ast_hash": "bbf101faff49d1d6e89dbdd7ecd6d424",
+    "semantic_hash": "bbf101faff49d1d6e89dbdd7ecd6d424"
+  },
+  "/home/amal/mt-engine/backtest_results/7fdb1e4546be7e95.json": {
+    "mtime": 1780012633.8760824,
+    "ast_hash": "ba18631ff07032209e3072e060519f1e",
+    "semantic_hash": "ba18631ff07032209e3072e060519f1e"
+  },
+  "/home/amal/mt-engine/backtest_results/606356fd50a6eb82.json": {
+    "mtime": 1780012635.384091,
+    "ast_hash": "5e87f47d6a8074f41a869d57f54e4516",
+    "semantic_hash": "5e87f47d6a8074f41a869d57f54e4516"
+  },
+  "/home/amal/mt-engine/backtest_results/58cd280c99b13709.json": {
+    "mtime": 1780012632.8450763,
+    "ast_hash": "be9a6a4f5c0409e93f6de7efa81c2e50",
+    "semantic_hash": "be9a6a4f5c0409e93f6de7efa81c2e50"
+  },
+  "/home/amal/mt-engine/backtest_results/d03cbc947456bb75.json": {
+    "mtime": 1780012634.1530838,
+    "ast_hash": "5bad31e19fb7da2bf06a886efd4e8ed0",
+    "semantic_hash": "5bad31e19fb7da2bf06a886efd4e8ed0"
+  },
+  "/home/amal/mt-engine/backtest_results/9898891e4d4d62ef.json": {
+    "mtime": 1780012634.8080876,
+    "ast_hash": "85f86e66e736543050ac90e86b3d0488",
+    "semantic_hash": "85f86e66e736543050ac90e86b3d0488"
+  },
+  "/home/amal/mt-engine/backtest_results/a2c126c89ca3e0cf.json": {
+    "mtime": 1780012632.945077,
+    "ast_hash": "522ad01b5db007d349a656fe70cfe244",
+    "semantic_hash": "522ad01b5db007d349a656fe70cfe244"
+  },
+  "/home/amal/mt-engine/backtest_results/4f5f08b172bfd488.json": {
+    "mtime": 1780012634.6200864,
+    "ast_hash": "78466d59e944eda96f1ebde37380cd8c",
+    "semantic_hash": "78466d59e944eda96f1ebde37380cd8c"
+  },
+  "/home/amal/mt-engine/backtest_results/8cbd771d491182fc.json": {
+    "mtime": 1780012634.4410856,
+    "ast_hash": "43bdc438c87dec07a8e7a3d3ce25188f",
+    "semantic_hash": "43bdc438c87dec07a8e7a3d3ce25188f"
+  },
+  "/home/amal/mt-engine/backtest_results/7b79d5c987991f37.json": {
+    "mtime": 1780012634.530086,
+    "ast_hash": "cc294ff1d499e6d31ce1e6bc2a6777b4",
+    "semantic_hash": "cc294ff1d499e6d31ce1e6bc2a6777b4"
+  },
+  "/home/amal/mt-engine/backtest_results/703c2879c399537c.json": {
+    "mtime": 1780012633.5620806,
+    "ast_hash": "94746ea5218ffd402a70c85384cad532",
+    "semantic_hash": "94746ea5218ffd402a70c85384cad532"
+  },
+  "/home/amal/mt-engine/backtest_results/6844ca15123759f0.json": {
+    "mtime": 1780012635.24109,
+    "ast_hash": "9ce41cf3f6ce0f5ac0f699fa30cf5b4d",
+    "semantic_hash": "9ce41cf3f6ce0f5ac0f699fa30cf5b4d"
+  },
+  "/home/amal/mt-engine/scripts/inject_phase4_demo.py": {
+    "mtime": 1780050748.6141858,
+    "ast_hash": "856b663f30c421f738a7c3c8efc11621",
+    "semantic_hash": "856b663f30c421f738a7c3c8efc11621"
+  },
+  "/home/amal/mt-engine/scripts/inject_phase3_demo.py": {
+    "mtime": 1780050747.417179,
+    "ast_hash": "b369040752dc6e0a76f734618af1f8cd",
+    "semantic_hash": "b369040752dc6e0a76f734618af1f8cd"
+  },
+  "/home/amal/mt-engine/scripts/inject_phase5_demo.py": {
+    "mtime": 1780050738.6341288,
+    "ast_hash": "7a2020bd94cf408b6f2a66dc43c4c7ba",
+    "semantic_hash": "7a2020bd94cf408b6f2a66dc43c4c7ba"
+  },
+  "/home/amal/mt-engine/scripts/sample_executor_consumer.py": {
+    "mtime": 1780050345.3878765,
+    "ast_hash": "e2a4f8ae4c4f088e497cec8fc8a65b4d",
+    "semantic_hash": "e2a4f8ae4c4f088e497cec8fc8a65b4d"
+  },
+  "/home/amal/mt-engine/RUNBOOK.md": {
+    "mtime": 1780053959.483464,
+    "ast_hash": "6c2910efb3b52130207959ef75943257",
+    "semantic_hash": "6c2910efb3b52130207959ef75943257"
+  },
+  "/home/amal/mt-engine/ARCHITECTURE.md": {
+    "mtime": 1779960598.831366,
+    "ast_hash": "d6b959ed492d6bd5b7f91860565ef389",
+    "semantic_hash": "d6b959ed492d6bd5b7f91860565ef389"
+  },
+  "/home/amal/mt-engine/STEPS_TAKEN.md": {
+    "mtime": 1780012654.8292017,
+    "ast_hash": "79b13a590d91e095634e1249f0c3d863",
+    "semantic_hash": "79b13a590d91e095634e1249f0c3d863"
+  },
+  "/home/amal/mt-engine/docker-compose.dev.yml": {
+    "mtime": 1779961001.4166927,
+    "ast_hash": "ff8bea944fc877caf558634a4671d2c4",
+    "semantic_hash": "ff8bea944fc877caf558634a4671d2c4"
+  },
+  "/home/amal/mt-engine/config/watchlist.yaml": {
+    "mtime": 1779961012.7737584,
+    "ast_hash": "216f2a93236c5eb6396c4d3e2ef45f37",
+    "semantic_hash": "216f2a93236c5eb6396c4d3e2ef45f37"
+  },
+  "/home/amal/mt-engine/config/weights.yaml": {
+    "mtime": 1779964173.2256157,
+    "ast_hash": "1538157fd61c92e808c0eab9294a555b",
+    "semantic_hash": "1538157fd61c92e808c0eab9294a555b"
+  },
+  "/home/amal/mt-engine/config/manipulation.dev.yaml": {
+    "mtime": 1780010540.039258,
+    "ast_hash": "66c66d30e5b601cf5dd19eb7aa5c0705",
+    "semantic_hash": "66c66d30e5b601cf5dd19eb7aa5c0705"
+  },
+  "/home/amal/mt-engine/config/manipulation.yaml": {
+    "mtime": 1780010071.20356,
+    "ast_hash": "df86266c6d375f9369f24acdc2601a6a",
+    "semantic_hash": "df86266c6d375f9369f24acdc2601a6a"
+  },
+  "/home/amal/mt-engine/config/risk.yaml": {
+    "mtime": 1780049715.7592564,
+    "ast_hash": "78f8e5afad8a46be7c49245948713422",
+    "semantic_hash": "78f8e5afad8a46be7c49245948713422"
+  }
+}

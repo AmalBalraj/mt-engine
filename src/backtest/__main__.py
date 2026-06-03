@@ -10,6 +10,7 @@ from src.backtest.engine import BacktestReplayEngine, BacktestRunConfig
 from src.backtest.sweep import run_sweep
 from src.logging_config import configure_logging
 from src.redis_client import build_redis_client
+from src.scoring.decision_mapper import DecisionThresholds
 from src.scoring.risk_config import RiskConfig
 from src.scoring.weights import ScoringWeights
 from src.watchlist import load_tickers
@@ -43,6 +44,7 @@ async def async_main(argv: list[str] | None = None) -> None:
         ticker_filter=ticker_filter,
         weights=ScoringWeights.from_yaml(args.weights),
         risk_config=RiskConfig.from_yaml(settings.risk_file),
+        thresholds=DecisionThresholds.from_env(),
         results_dir=Path(args.results_dir),
     )
     try:

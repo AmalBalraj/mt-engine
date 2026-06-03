@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #30363d #0d1117;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  *::-webkit-scrollbar-track {
+    background: #0d1117;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: #30363d;
+    border-radius: 3px;
+  }
+}
+
+body {
+  margin: 0;
+  background: #0d1117;
+  color: #c9d1d9;
+}
+
+/* Recharts overrides for dark theme */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: #30363d;
+}
+.recharts-text {
+  fill: #8b949e;
+  font-size: 11px;
+}
+
+/* Action badge colors */
+.badge-strong-buy { @apply bg-green-600 text-white; }
+.badge-buy { @apply bg-emerald-700 text-white; }
+.badge-hold { @apply bg-gray-600 text-white; }
+.badge-sell { @apply bg-red-700 text-white; }
+.badge-strong-sell { @apply bg-red-600 text-white; }
+
+/* Score bar */
+.score-bar-positive {
+  background: linear-gradient(90deg, #00c85333, #00c853);
+}
+.score-bar-negative {
+  background: linear-gradient(270deg, #ff174433, #ff1744);
+}
